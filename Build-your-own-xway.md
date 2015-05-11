@@ -120,7 +120,7 @@ umount /dev/disk1s1</pre>
 <p class="graf--p">#startup #distro #beta #raspberry #raspbian #maker #iot #html5</p>
 <p class="graf--p">PS: If you had any problems or you find a mistake anywhere in this tutorial, please reach us through <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1JYmuqX" data-href="http://bit.ly/1JYmuqX">twitter</a>, <a class="markup--anchor markup--p-anchor" href="https://www.facebook.com/pages/NetBeast/1586098188284666?ref=ts&amp;fref=ts" data-href="https://www.facebook.com/pages/NetBeast/1586098188284666?ref=ts&amp;fref=ts">facebook</a>, <a class="markup--anchor markup--p-anchor" href="https://github.com/netbeast-co" data-href="https://github.com/netbeast-co">github</a> or this post.</p>
 <p class="graf--p">Written with ❤ by Luis F. Pinto &amp; <a class="markup--anchor markup--p-anchor" href="https://twitter.com/_jesusdario" data-href="https://twitter.com/_jesusdario">Jesús D. Rivera</a>. </p>
-<p>Also reviewed and edited with ❤ by <a class="markup--anchor markup--p-anchor" href="https://twitter.com/_jesusdario" data-href="https://es.linkedin.com/pub/jon-senra-dearle/95/418/3bb">Jon Senra.</p>
+
 
 </div>
 </div>
