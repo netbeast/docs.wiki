@@ -97,4 +97,3 @@
 <p class="graf--p">As always, any questions you have, go ahead and ask us in this very post, <a class="markup--anchor markup--p-anchor" href="https://twitter.com/NetBeast_co" data-href="http://bit.ly/1JYmuqX">Twitter</a> or <a class="markup--anchor markup--p-anchor" href="https://www.facebook.com/pages/NetBeast/1586098188284666?fref=ts" rel="nofollow" data-href="https://www.facebook.com/pages/NetBeast/1586098188284666?fref=ts">Facebook</a>.</p>
 
 <p class="graf--p">Sincerely, <a class="markup--anchor markup--p-anchor" href="https://twitter.com/_jesusdario" rel="nofollow" data-href="https://twitter.com/_jesusdario">Jesús Darío</a>.</p>
-<p> Reviewed with ♥ by <a href="https://es.linkedin.com/pub/jon-senra-dearle/95/418/3bb" target="_blank">Jon Senra</a></p>
