@@ -1,4 +1,4 @@
-#Iot in html5.
+#Iot in html5
 
 <a title="github repo" href="https://github.com/netbeast-co/xy-dashboard/tree/master/public">https://github.com/netbeast-co/xy-dashboard/tree/master/public</a>
 
