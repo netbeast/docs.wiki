@@ -92,4 +92,3 @@ Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.
 &nbsp;
 
 <p>Written with ♥, by Luis F. Pinto</p>
-<p>Also edited and reviewed with ♥, by <a href="https://es.linkedin.com/pub/jon-senra-dearle/95/418/3bb" target="_blank">Jon Senra</a></p>
