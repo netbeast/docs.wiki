@@ -12,4 +12,3 @@ And make a little change in <em>package.json</em> introducing the <strong>relati
 
 <p>Written with ♥, by Pablo Pizarro.</p>
 <p>Also reviewed and edited with ♥, by <a href="https://es.linkedin.com/pub/jon-senra-dearle/95/418/3bb" target="_blank">Jon Senra</a>.</p>
-<p>Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.</p>
