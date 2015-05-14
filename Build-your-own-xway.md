@@ -117,9 +117,9 @@ umount /dev/disk1s1</pre>
 <h3 class="graf--h3" data-align="center">Thanks.</h3>
 <h4 class="graf--h4" data-align="center">Sincerely, the netBeast staff.</h4>
 <div class="graf--mixtapeEmbed"><a class="markup--anchor markup--mixtapeEmbed-anchor" title="https://sourceforge.net/projects/xyos/" href="https://sourceforge.net/projects/xyos/" data-href="https://sourceforge.net/projects/xyos/"><strong class="markup--strong markup--mixtapeEmbed-strong">xyos</strong>
-<em class="markup--em markup--mixtapeEmbed-em">Download xway os.</em>sourceforge.net</a></div>
+<em class="markup--em markup--mixtapeEmbed-em">Download xway os.</em>http://j.mp/xyos-for-rpi2</a></div>
 <p class="graf--p">#startup #distro #beta #raspberry #raspbian #maker #iot #html5</p>
-<p class="graf--p">PS: If you had any problems or you find a mistake anywhere in this tutorial, please reach us through <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1JYmuqX" data-href="http://bit.ly/1JYmuqX">twitter</a>, <a class="markup--anchor markup--p-anchor" href="https://www.facebook.com/pages/NetBeast/1586098188284666?ref=ts&amp;fref=ts" data-href="https://www.facebook.com/pages/NetBeast/1586098188284666?ref=ts&amp;fref=ts">facebook</a>, <a class="markup--anchor markup--p-anchor" href="https://github.com/netbeast-co" data-href="https://github.com/netbeast-co">github</a> or this post.</p>
+<p class="graf--p">PS: If you had any problems or you find a mistake anywhere in this tutorial, please reach us through <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1JYmuqX" data-href="http://bit.ly/1JYmuqX">twitter</a>, <a class="markup--anchor markup--p-anchor" href="http://on.fb.me/1GoIhXH" data-href="http://on.fb.me/1GoIhXH">facebook</a>, <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1I3mIhd" data-href="http://bit.ly/1I3mIhd">github</a> or this post.</p>
 <p class="graf--p">Written with ❤ by Luis F. Pinto &amp; <a class="markup--anchor markup--p-anchor" href="https://twitter.com/_jesusdario" data-href="https://twitter.com/_jesusdario">Jesús D. Rivera</a>. </p>
 
 
