@@ -10,4 +10,11 @@ var requestSync = require('sync-request');
 var config = JSON.parse(requestSync('GET', 'http://localhost/config').getBody());
 ```
 
+Resulting in:
+```
+{"port":3000,"appsDir":"/Users/jdario/Development/xy-dashboard/sandbox","tmpDir":"/Users/jdario/Development/xy-dashboard/tmp","publicDir":"/Users/jdario/Development/xy-dashboard/public"}
+```
+
 To see which routes are available you can visit http://home.xy/#/routes at your running xway.
+
+![Routes Sample Screenshot](https://lh5.googleusercontent.com/jzZDcu17G-e_vRxZOWWTiW1gXiDC5rqzqO87UP69nfzuUVZHVFi9uGEh1aqn7TV7xQN3Aa6MPSmcq2k=w2506-h996-rw)
