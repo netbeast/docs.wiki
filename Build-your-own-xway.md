@@ -23,7 +23,7 @@
 
 </div>
 <figcaption class="imageCaption">2 WiFi Dongles, 1 SD/microSD card, 1 Raspberry Pi A/B/B+/2</figcaption></figure>
-<p class="graf--p">xway os distro — get it <a class="markup--anchor markup--p-anchor" href="http://docs.netbeast.co/how-to-install-and-configure-xyos/" data-href="https://sourceforge.net/projects/xyos/files/latest/download">here</a>.</p>
+<p class="graf--p">xway os distro — get it <a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" data-href="http://j.mp/xyos-for-rpi2">here</a>.</p>
 <p class="graf--p">[micro] SD/microSD card to install it. We recommend minimum a 4Gb card.</p>
 <p class="graf--p">One WiFi dongle. Make it two if you want to use xway as a network gateway.</p>
 <p class="graf--p">The Raspiberry Pi (any of models A/B/B+ (for xway os for Rpi 1) and model 2 (for xway os for Rpi2)</p>
@@ -40,7 +40,7 @@
 # You will see your SD identifier. It should be something like
 # "mmcbl*" or "sd*", in Linux. From a macbook I can read 
 # "/dev/disks1" after formatting the SD with Disk Utility</pre>
-<p class="graf--p">2. Unmount partitions before burning the xway-os.img you downloaded from SourceForge [<a class="markup--anchor markup--p-anchor" href="https://sourceforge.net/projects/xyos/files/latest/download" rel="nofollow" data-href="https://sourceforge.net/projects/xyos/files/latest/download">https://sourceforge.net/projects/xyos/files/latest/download</a>]. If you have more than one, unmount all of them.</p>
+<p class="graf--p">2. Unmount partitions before burning the xway-os.img you downloaded from SourceForge [<a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" rel="nofollow" data-href="http://j.mp/xyos-for-rpi2">http://j.mp/xyos-for-rpi2</a>]. If you have more than one, unmount all of them.</p>
 
 <pre class="graf--pre"># umount /dev/[partition identifier] identifier. In my case:
 umount /dev/disk1s1</pre>
@@ -64,7 +64,8 @@ umount /dev/disk1s1</pre>
 <figure class="graf--figure">
 <div class="aspectRatioPlaceholder is-locked">
 <div class="aspect-ratio-fill"></div>
-<img class="graf-image" src="https://d262ilb51hltx0.cloudfront.net/max/1600/1*zSim7HpHPOZCL_EPBfhVgg.png" alt="" data-image-id="1*zSim7HpHPOZCL_EPBfhVgg.png" data-width="582" data-height="198" />
+
+<a href="http://docs.netbeast.co/wp-content/uploads/2015/05/Captura-de-pantalla-2015-05-14-a-las-10.47.06.png"><img src="http://docs.netbeast.co/wp-content/uploads/2015/05/Captura-de-pantalla-2015-05-14-a-las-10.47.06-300x100.png" alt="Captura de pantalla 2015-05-14 a las 10.47.06" width="300" height="100" class="alignnone size-medium wp-image-222" /></a>
 
 </div>
 <figcaption class="imageCaption">netbeast-xy will spawn automatically out-of-the-box</figcaption></figure>
