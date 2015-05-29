@@ -16,7 +16,7 @@ Or you can join the community! Visit http://bit.ly/1FfOLZS
 * <a href="https://github.com/netbeast-co/xway/wiki/How-to-set-a-logo-for-your-application">Set a logo for your applications</a>
 
 ## Report an issue or ask us
-<img src="https://github.com/netbeast-co/xway/blob/master/img/Screen%20Shot%202015-05-16%20at%2020.28.52.png?raw=true" />
+<img src="https://github.com/netbeast-co/xway/blob/master/img/contribute-cap.png?raw=true" />
 
 ## xway project roadmap
 - [x] Raspberry Pi lightweight distro
@@ -41,7 +41,10 @@ Or you can join the community! Visit http://bit.ly/1FfOLZS
   - [ ] Monetization system
   - [ ] Cloud services
 - [ ] Go native in mobile devices
-- [ ] Whatever awesome things you like to be in! Join our community or fork any of our current projects! http://apps.xway.io
+- [ ] Whatever awsome things you like to be in! Join our community or fork any of our current projects! http://apps.xway.io
 
 ### Chat with us
 We are at gitter: http://bit.ly/1dQmFKt
+
+<br/>
+<img src="https://github.com/netbeast-co/xway/blob/master/img/open-source.png?raw=true" height="140px" width="auto"/><img src="https://github.com/netbeast-co/xway/blob/master/img/open-hw.png?raw=true" height="140px" width="auto"/>
