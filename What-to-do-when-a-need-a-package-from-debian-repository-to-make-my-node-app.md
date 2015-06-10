@@ -18,10 +18,10 @@ Save this as packages.sh (or whatever) in your project directory.
 
 **3. In the Package.json file, add this on the script section:**
 ...
-  "scripts": {
- "packages": "./packages.sh",
-    "start": "node server.js"
-  }
+ ** "scripts": {**
+ **"packages": "./packages.sh",**
+    **"start": "node server.js"**
+  **}**
 ...
 
 Reminder: If you have named your script file with another name, keep this name. 
