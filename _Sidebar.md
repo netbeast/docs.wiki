@@ -1,0 +1,42 @@
+# xway
+* [Home](https://github.com/netbeast-co/xway/wiki)
+* [Site](http://xway.io)
+* [Marketplace](http://netbeast.co)
+
+### [Why xway?](https://github.com/netbeast-co/xway/wiki/Why-xway)
+
+### Develop apps
+* [App structure](https://github.com/netbeast-co/xway/wiki/xway-applications)
+* [SDK tools](https://github.com/netbeast-co/xy-cli)
+* Dashboard API
+     * [Route based proxy](https://github.com/netbeast-co/xway/wiki/How-to-reach-your-running-app)
+
+### Collaborate
+Fork any of our projects as [Dashboard](https://github.com/netbeast-co/xy-dashboard) or [SDK Client]
+(https://github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
+
+### Operative system design
+* User Interface
+* Architecture
+* Dashboard implementation
+* Applications
+* Resources
+* IPC (Inter-Process Communications)
+* M2M communications
+
+### Hardware and compatibility
+* Available platforms
+* Interfaces
+* Domotics protocols
+
+### Guides
+- [Install an app on xway](https://github.com/netbeast-co/xway/wiki/Install-your-own-app-into-xway)
+- [Build your own](https://github.com/netbeast-co/xway/wiki/Build-your-own-xway)
+- [Update the dashboard](https://github.com/netbeast-co/xway/wiki/How-to-update-the-dashboard)
+
+### Examples and developer stories
+- Notification service
+- thethings.io
+- Slideshow streaming
+- Presence detector
+- Local net hard drive
