@@ -11,9 +11,9 @@
 * Dashboard API
      * [Route based proxy](https://github.com/netbeast-co/xway/wiki/How-to-reach-your-running-app)
 
-### Collaborate
-Fork any of our projects as [Dashboard](https://github.com/netbeast-co/xy-dashboard) or [SDK Client]
-(https://github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
+> ### Collaborate
+> Fork any of our projects as [Dashboard](https://github.com/netbeast-co/xy-dashboard) or [SDK Client]
+> (https://github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
 
 ### Operative system design
 * User Interface
