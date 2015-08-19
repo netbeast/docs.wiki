@@ -17,7 +17,7 @@
 
 ### Operative system design
 * User Interface
-* Architecture
+* [Architecture](https://github.com/netbeast-co/xway/wiki/Architecture)
 * Dashboard implementation
 * Applications
 * Resources
