@@ -5,7 +5,8 @@ Instead of stablishing a protocol or bold rules for resource discovery (and sinc
 
 ### Implementation
 As always, for modularity, this system will be implemented as an app that can be installed or uninstalled from xway, allowing developers to create their own solutions and stop or launch them. It consists on a SQLite database with a single table for resources (another table shall be appended for subscription). A resource is the group of actions that can be applied on the same topic and application. The same topic (lighting, for example) may have different resources, thus different apps, all with the same methods –actions– (turn on, turn off, change color).
-Actions
+
+### Actions table
 
 | id |	app |	location | topic | method |	hook |
 | ---|     ---|         ---|    ---|     ---|       ---|
@@ -38,7 +39,7 @@ Each app can register as many resources as it asks to. All would be removed if t
 
 This model allows subscription to events and actions. Events should be designed as other table that subscribes to topics, locations or ids about other resources, allowing actions to be performed secuentally or programatically as in a smart house is suppose to be done.
 
-**Events**
+### Events table
 
 | resource_id | target_id | payload |
 |-------------|:---------:|--------:|
