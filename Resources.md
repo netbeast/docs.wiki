@@ -10,7 +10,7 @@ As always, for modularity, this system will be implemented as an app that can be
 
 | id |	app |	location | topic | method |	hook |
 | ---|     ---|         ---|    ---|     ---|       ---|
-| 1 |	ABC lights |	Living Room	| Illumination | set	/api/illumination |
+| 1 |	ABC lights |	Living Room	| Illumination | set | /api/illumination |
 | 2 |	Thermostat |	Bedroom	| Temperature |	set |	/temp |
 | 3 |	Thermostat |	Bedroom	| Temperature |	get |	/temp |
 | 5 |	SecuritySystems | Entrance |	Presence | get	| mqtt://localhost:4444 |
