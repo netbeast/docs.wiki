@@ -20,7 +20,7 @@
 * [Architecture](https://github.com/netbeast-co/xway/wiki/Architecture)
 * Dashboard implementation
 * Applications
-* Resources
+* [Resources](https://github.com/netbeast-co/xway/wiki/Resources)
 * IPC (Inter-Process Communications)
 * M2M communications
 
