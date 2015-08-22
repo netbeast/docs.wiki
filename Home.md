@@ -22,16 +22,17 @@ Or you can join the community! Visit http://bit.ly/1FfOLZS
  - [x] <a href="http://bit.ly/1H3Sucm">Raspberry Pi 2</a>
  - [x] node.js apps
  - [x] python apps
-- [x] <a href="http://bit.ly/1IAsFUm">Real time dashboard in node.js</a>
+- [x] [Real time dashboard in node.js](http://bit.ly/1IAsFUm)
  - [x] cross-platform notification system
  - [x] Install from tar.gz
- - [ ] Install from any git service
+ - [x] Install from any git service
+ - [ ] Launch apps on start
 - [x] <a href="http://bit.ly/1AZ3uDk">Command line tool</a>: `npm install -g xway`
  - [x] Scaffold apps
  - [x] Package apps
  - [x] Find xways in local network using nmap
- - [ ] Install apps to xway from command line: `xway install home.xway`
- - [ ] Publish apps to market: `xway publish`
+ - [x] Install apps to xway from command line: `xway install home.xway`
+ - [ ] Publish apps to market: `xway publish` – *In development*
 - [x] <a href="http://bit.ly/1IUwHpC">Beta of the marketplace</a>
   - [x] Publish from GitHub
   - [x] Publish from tar.gz
