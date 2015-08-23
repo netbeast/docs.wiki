@@ -33,7 +33,7 @@
 - [Install an app on xway](https://github.com/netbeast-co/xway/wiki/Install-your-own-app-into-xway)
 - [Build your own](https://github.com/netbeast-co/xway/wiki/Build-your-own-xway)
 - [Update the dashboard](https://github.com/netbeast-co/xway/wiki/How-to-update-the-dashboard)
-- [Create local DNS bindings with **bind9**](https://github.com/netbeast-co/xway/wiki/Create-local-DNS-bindings)
+- [Create local DNS bindings](https://github.com/netbeast-co/xway/wiki/Create-local-DNS-bindings)
 
 ### Examples and developer stories
 - Notification service
