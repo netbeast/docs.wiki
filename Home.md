@@ -28,6 +28,10 @@ Or you can join the community! Visit http://bit.ly/1FfOLZS
  - [x] Install from any git service
  - [ ] Launch apps on start
  - [ ] Launch apps by indepent users
+- [ ] Resources API
+ - [ ] actions
+ - [ ] events
+ - [ ] node.js wrapper
 - [x] <a href="http://bit.ly/1AZ3uDk">Command line tool</a>: `npm install -g xway`
  - [x] Scaffold apps
  - [x] Package apps
