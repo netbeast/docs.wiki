@@ -34,6 +34,7 @@
 - [Build your own](https://github.com/netbeast-co/xway/wiki/Build-your-own-xway)
 - [Update the dashboard](https://github.com/netbeast-co/xway/wiki/How-to-update-the-dashboard)
 - [Create local DNS bindings](https://github.com/netbeast-co/xway/wiki/Create-local-DNS-bindings)
+- [Notification service configuration](https://github.com/netbeast-co/xway/wiki/Notification-Service-Configuration)
 
 ### Examples and developer stories
 - Notification service
