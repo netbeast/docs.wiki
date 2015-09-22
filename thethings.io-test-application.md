@@ -185,4 +185,4 @@ Netbeast: http://netbeast.co  /staff@netbeast.co
 
 Thethings.io: https://thethings.io
 
-*Be brave and make your own apps. We are looking forward to know them 
+* Be brave and make your own apps. We are looking forward to know them 
