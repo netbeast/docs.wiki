@@ -1,38 +1,38 @@
-# TEST APPLICATION NETBEAST&THETHINGS.IO
+# Cloud integration with thethings.io
 
 ## 1. SUMMARY
 
-In this file, we will explain how to manage smart things (in this case wemo switch) using thethings.io cloud service. 
+In this file, we will explain how to manage smart things (in this case a belkin wemo switch) using thethings.io cloud service. 
 
-We will create a simple application which can turn on/off wemo switch and send wemo switch status to the cloud. Also we will be able to read wemo switch status from the cloud service of thethings.io
+We will create a simple application which can turn on/off the wemo switch and send its status to the cloud. We will also be able to read the Wemo switch's status using thethings.io's cloud services.
 
 ***
 
-## 2. SETTING UP
+## 2. SET UP
 
 We will need to set up thethings.io cloud and the development environment.
 
 ### 1. thethings.io cloud
 
-First of all, you need to create an account. You can do that here : [Create an account ](https://panel.thethings.io/#/register)
+First of all, we need to create an account on thethings.io. You can do that here : [Create an account ](https://panel.thethings.io/#/register)
 
-Once that you have created your account. Log in and follow this [Guide](https://developers.thethings.io)
+Now that you have created your account log in and follow this useful [Guide](https://developers.thethings.io)
 
-You will need to get an activation code in order to get a thing token code. That will be necessary to communicate you application with the cloud. You can't miss it if you follow the guide. 
+We will need to get an activation code in order to obtain a thing token code. This is necessary to communicate our application with the cloud. You can't miss it if you follow the guide. 
 
-As soon as you get your thing token code, you will be ready for going to the next step. 
+As soon as you get your thing token code, you'll be ready for the next step. 
 
 ***
 
 ### 2. development environment. 
 
-You have to configure you development environment. 
+We have to configure the development environment. 
 
-You should have installed npm and node. If other case, do it!. 
+As basic setup for the development of the application, you should have installed npm and node.js. If not, you should do so now. 
 
-You need to install the xway package manager through npm. Look this [guide](https://www.npmjs.com/package/xway) to get it.
+You need to install the netbeast package manager through npm. Look this [guide](https://www.npmjs.com/package/xway) to get it.
 
-Create an app called wemoswitch 
+We will create an app called wemoswitch 
 
 `xway new wemoswitch`
 
@@ -42,19 +42,19 @@ Now, we need to add some node modules.
 2. `npm install thethingsio-api --save`
 3. `npm install wemo-client --save`
 
-* --save option is recommending for update package.json file. 
+* --save option is recommended to update package.json file. 
 
-Now, we are ready for start coding. 
+Now, we are ready to start coding. 
 
 ***
 
 ## 3. CODING
 
-When you have created an app, also a server.js file has been created. This is our main file where we will put all the code. 
+Once you have created an app, a server.js file while have been created. This is our main backend file where we will put all the code. 
 
-You will need to create a second server.js file. Named it with a different name, for instance, server2.js.
+We will need to create a second server file. Name it with a different name, for instance, server2.js.
 
-We also need to create a config.json file. Here we will type our thing toke that we have got from thething.io. You need to write on this way: 
+We also need to create a config.json file. Here we will type our thing token previously obtained from thethings.io. We need to write it this way: 
 
 ***
 
@@ -70,7 +70,7 @@ We also need to create a config.json file. Here we will type our thing toke that
 
 ### server.js 
 
-In this file, we will create an application which is able to turn on/off the wemo switch and also we will write that value (on/off) on thethings.io cloud service.
+In this file, we will create an application which is able to turn on/off the Wemo switch and also we will write that value (on/off) on thethings.io cloud service.
 
 ```
 var theThingsAPI = require('thethingsio-api');
@@ -91,7 +91,7 @@ var option = {
   ]
 }
 
-//Wemo code to activate or desactivate wemo switch.
+// Wemo code to activate or deactivate wemo switch.
 
 wemo.discover(function(deviceInfo) {
   // Get the client for the found device
@@ -109,7 +109,7 @@ wemo.discover(function(deviceInfo) {
 });
 
 
-//The thing IO CODE
+// The things IO CODE
 
 //This is usually fired when there are problems with the activation code
 client.on('error', function (error) {
@@ -128,7 +128,7 @@ setInterval(function () {
 })
 ```
 
-This app will write wemo switch status each second on thethings.io cloud.
+This app will write Wemo switch status each second on thethings.io cloud.
 
 ***
 
@@ -159,19 +159,21 @@ client.on('ready', function () {
 });
 ```
 
-This app will read wemo switch status each second from thethings.io cloud.
+This app will read Wemo switch status each second from thethings.io cloud.
 
 ***
 
 ## 4. TESTING
 
-1. Open one terminal and type node server.js
+1. Open one terminal and type 
+
+`node server.js`
 
 You will see a message with key and status value.
 
 That means that you are writing the value on thethings.io cloud.
 
-Also wemo switch turns on/off. It depends on what value you are sending. 
+Also Wemo switch will turn on/off. It depends on the value that you are sending. 
 
 2. Open a second terminal and type server2.js
 
@@ -185,4 +187,4 @@ Netbeast: http://netbeast.co  /staff@netbeast.co
 
 Thethings.io: https://thethings.io
 
-* Be brave and make your own apps. We are looking forward to know them 
+* Be brave and make your own apps. We are looking forward to checking the incredible things you make!
