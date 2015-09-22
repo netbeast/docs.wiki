@@ -181,7 +181,7 @@ You will receive the data from thethings.io cloud
 
 ##CONTACT
 
-Netbeast: netbeast.co/staff@netbeast.co
+Netbeast: http://netbeast.co  /staff@netbeast.co
 
 Thethings.io: https://thethings.io
 
