@@ -38,7 +38,7 @@
 
 ### Examples and developer stories
 - Notification service
-- thethings.io
+- [thethings.io](https://github.com/netbeast-co/xway/wiki/thethings.io-test-application)
 - Slideshow streaming
 - Presence detector
 - Local net hard drive
