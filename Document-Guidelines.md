@@ -27,4 +27,7 @@ For readability we chose a most modern and responsible standard. No semicolons. 
 
 [![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)
 
+### When done writing a document, add its link to the side bar index. 
+An index should also soon be included in main README.md of all NetBeast repos.
+
 <small> 🍺 And try not to write too much while drunk <small>
