@@ -1,7 +1,8 @@
 # xway
-* [Home](https://github.com/netbeast-co/xway/wiki)
-* [Site](http://xway.io)
-* [Marketplace](http://netbeast.co)
+* [Home](//github.com/netbeast-co/xway/wiki)
+* [Site](//xway.io)
+* [Marketplace](//netbeast.co)
+* [Document Guidelines](//github.com/netbeast-co/xway/wiki/Document-Guidelines)
 
 ### [Why xway?](https://github.com/netbeast-co/xway/wiki/Why-xway)
 
