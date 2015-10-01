@@ -14,11 +14,11 @@ First of all content must be **relevant**. For ensuring this we have created a s
 ## Document Structure
 All documents must include: 
 
-1. **References** which tutorials or info have been followed. It should come _first_ so new readers are able to check other tutorials and choose what is best.
 1. **Briefing** to know what is it about. Motivations if they are particularly relevant.
 1. **Graphic assets** or **previews** if they are suitable. It is better to _see_ the result in order understand what is the document for.
 1. **Body** that encloses the information that is relevant to the section. <u>Code samples must be linked to their corresponding repo document</u> if existing. 
 1. **How to collaborate** or make further advance in that direction. <u>Pull requests must be asked to the reader</u> if there is something that might be improved.
+1. **References** which tutorials or info have been followed. 
 
 They also should be as short and concrete as possible and gather a unit of information. If you feel that something is fuzzy, invite readers to conversation in gitter! [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/netbeast-co/xway?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
