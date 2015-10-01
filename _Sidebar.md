@@ -1,20 +1,20 @@
 # xway
-* [Home](//github.com/netbeast-co/xway/wiki)
-* [Site](//xway.io)
-* [Marketplace](//netbeast.co)
+* [Home](http://github.com/netbeast-co/xway/wiki)
+* [Site](http://netbeast.co)
+* [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/xway/wiki/Document-Guidelines)
 
 ### [Why xway?](https://github.com/netbeast-co/xway/wiki/Why-xway)
 
 ### Develop apps
-* [App structure](https://github.com/netbeast-co/xway/wiki/xway-applications)
-* [SDK tools](https://github.com/netbeast-co/xy-cli)
+* [App structure](//github.com/netbeast-co/xway/wiki/xway-applications)
+* [SDK tools](//github.com/netbeast-co/xy-cli)
 * Dashboard API
-     * [Route based proxy](https://github.com/netbeast-co/xway/wiki/How-to-reach-your-running-app)
+     * [Route based proxy](//github.com/netbeast-co/xway/wiki/How-to-reach-your-running-app)
 
 ### Collaborate
-> Fork any of our projects as [Dashboard](https://github.com/netbeast-co/xy-dashboard) or [SDK Client]
-> (https://github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
+> Fork any of our projects as [Dashboard](//github.com/netbeast-co/xy-dashboard) or [SDK Client]
+> (//github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
 
 ### Operative system design
 * User Interface
