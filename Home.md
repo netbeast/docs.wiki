@@ -29,24 +29,26 @@ Or you can join the community! Visit http://bit.ly/1FfOLZS
  - [ ] Launch apps on start
  - [ ] Launch apps by indepent users
 - [ ] Resources API
- - [ ] actions
+ - [x] actions
  - [ ] events
- - [ ] node.js wrapper
+ - [x] node.js wrapper
 - [x] <a href="http://bit.ly/1AZ3uDk">Command line tool</a>: `npm install -g xway`
  - [x] Scaffold apps
  - [x] Package apps
  - [x] Find xways in local network using nmap
  - [x] Install apps to xway from command line: `xway install home.xway`
- - [ ] Publish apps to market: `xway publish` – *In development*
+ - [x] Publish apps to market: `xway publish` – *In development*
 - [x] <a href="http://bit.ly/1IUwHpC">Beta of the marketplace</a>
   - [x] Publish from GitHub
   - [x] Publish from tar.gz
   - [ ] Open to all developers
   - [ ] Monetization system
   - [ ] Copyright protection
-  - [ ] Cloud services
+  - [x] Cloud services
 - [ ] Go native in mobile devices
-- [ ] Whatever awesome things you like to be in! Join our community or fork any of our current projects! http://apps.xway.io
+- [ ] Whatever awesome things you like to be in! Join our community or fork any of our current projects! 
+
+http://netbeast.co
 
 ### <a href="https://github.com/netbeast-co/xway/wiki/Resources-to-program-IoT">Resources to program IoT</a>
 Non exhaustive list to be a maker in python, javascript and node and platform suggestions as Arduino, Beagle Board, HummingBoard or Galileo.
