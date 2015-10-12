@@ -24,11 +24,13 @@ Look at this scheme.
 
 
 We have:
+
 1. Pc with debian and intel cpu architecture.
+
 2. RPI2 with OpenWRT and arm cpu architecture.
 
 * We can't compile the "Source" file in the rpi because it doesn't have the make utility. 
-* We can't compile the "Source" file in our pc and then copy that in the rpi because they have different cpu architectures (intel-arm) and it doesn't work.
+* We can't compile the "Source" file in our pc and then copy that in the rpi because they have different cpu architectures (intel vs arm) and it doesn't work.
 
 We need a "Cross compiler" that simulates arm architecture and compile it in our pc. 
 
