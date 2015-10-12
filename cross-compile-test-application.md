@@ -171,6 +171,8 @@ You will see
 
 * You have cross-compiled your first application successfully.
 
+***
+
 ##CONTACT
 
 Netbeast: http://netbeast.co / staff@netbeast.co
