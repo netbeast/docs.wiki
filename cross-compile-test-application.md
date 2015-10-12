@@ -173,4 +173,4 @@ You will see
 
 ##Contact
 
-Netbeast: http://netbeast.co /staff@netbeast.co
+Netbeast: http://netbeast.co / staff@netbeast.co
