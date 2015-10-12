@@ -6,7 +6,7 @@ Next generation routers for IoT
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
-### [Why router?](https://github.com/netbeast-co/router/wiki/Why-router)
+### [Why the Netbeast?](https://github.com/netbeast-co/router/wiki/Why-router)
 
 ### Develop apps
 * [App structure](//github.com/netbeast-co/router/wiki/router-applications)
