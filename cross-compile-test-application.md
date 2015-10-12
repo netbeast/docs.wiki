@@ -170,3 +170,7 @@ You will see
 ```
 
 * You have cross-compiled your first application successfully.
+
+##Contact
+
+Netbeast: http://netbeast.co /staff@netbeast.co
