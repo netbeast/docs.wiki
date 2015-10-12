@@ -92,21 +92,19 @@ cd openwrt
 make menuconfig
 ```
 
-If there is no error, you will se a menu like this:
-
-IMAGEN MENU
+If there is no error a shell script menu will be showed.
 
 * Choose your correct system architecture:
 
-IMAGEN MENU
+![menu](https://github.com/netbeast-co/router/blob/master/img/menuToolchain.png)
 
-* Choose build the Toolchain (This is the most important thing because this is the cross compiler)
+* Choose Package the OpenWrt-based Toolchain (This is the most important thing because this is the cross compiler)
 
-IMAGEN
+![toolchain](https://github.com/netbeast-co/router/blob/master/img/packageToolchain.png)
 
 * Exit and save
 
-IMAGEN
+![exit_toolchain](https://github.com/netbeast-co/router/blob/master/img/saveToolchain.png)
 
 * Compile
 
