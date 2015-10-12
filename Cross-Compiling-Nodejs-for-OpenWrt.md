@@ -4,16 +4,16 @@
 
 In this guide, we will explain how to compile Nodejs for any cpu-architecture supported.
 
-We will use the OpenWRT Toolchain. Before continuing, I recommend reading this useful [guide](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application) where that tool is introduced if you haven't done it yet.
+We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I recommend reading this useful [guide](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application) where that tool is introduced if you haven't done it yet.
 
 ***
 
 
 ##2. Prerequisites
 
-You should have downloaded and compiled the OpenWRT Toolchain according to your cpu-architecture. 
+**Option 1**: You should have downloaded and compiled the **OpenWRT Toolchain** according to your cpu-architecture. 
 
-In this example, we will work with arm cpu architecture.
+**Option 2**: You should have downloaded the **RPI Toolchain** (only raspberry pi architectures)
 
 ***
 
@@ -31,7 +31,9 @@ git clone https://github.com/nodejs/node
 cd node
 ```
 
-* Now, we need to define some global variables. This is the most important step. 
+* Now, we need to define some global variables. This is the most important step.
+
+**Option 1: OpenWRT Toolchain:**
 
 ```
 export AR=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-ar
@@ -43,9 +45,24 @@ export LIBPATH=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-archi
 export LDFLAGS='-Wl,-rpath-link '${LIBPATH}
 ```
 
+**Option 2: RPI Toolchain**
+
+```
+export AR=tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-linux-gnueabihf-ar
+export CC =tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-linux-gnueabihf-gcc
+export CXX =tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-linux-gnueabihf-g++
+export LINK =tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-linux-gnueabihf-g++
+```
+
 * Configuration file
+
+**Option 1: OpenWRT Toolchain:**
 ```
 ./configure --without-snapshot --without-npm 
+```
+**Option 2: RPI Toolchain**
+```
+./configure --without-snapshot --without-npm --dest-cpu=YOUR_ARCHITECTURE --dest-os=YOUR_OPERATIVE_SYSTEM --fully-static
 ```
 
 * Compile 
