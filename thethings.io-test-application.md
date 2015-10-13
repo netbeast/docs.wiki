@@ -34,7 +34,7 @@ You need to install the netbeast package manager through npm. Look this [guide](
 
 We will create an app called wemoswitch 
 
-`xway new wemoswitch`
+`netbeast new wemoswitch`
 
 Now, we need to add some node modules.
 
