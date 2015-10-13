@@ -6,13 +6,13 @@
 </div>
 <div class="section-content">
 <div class="section-inner layoutSingleColumn" style="text-align: left;">
-<h4 class="graf--h4">What is xway</h4>
-<p class="graf--p">xway is a new kind of router where you can install apps. It is open and built entirely using web technologies and powered by Raspberry Pi. You can make apps and test them on your local machine, fast and cheap, and then deploy them to our marketplace.</p>
+<h4 class="graf--h4">What is the Netbeast router</h4>
+<p class="graf--p">Is a new kind of router where you can install apps. It is open and built entirely using web technologies and powered by Raspberry Pi. You can make apps and test them on your local machine, fast and cheap, and then deploy them to our marketplace.</p>
 
-<h4 class="graf--h4">What is xway os?</h4>
-<p class="graf--p">xway os is a ripped <a class="markup--anchor markup--p-anchor" href="http://www.raspbian.org/" data-href="http://www.raspbian.org/">raspbian</a> distribution with a user-friendly dashboard that you can use to install, buy (in development) and manage applications.</p>
+<h4 class="graf--h4">What is Netbeast os?</h4>
+<p class="graf--p">Netbeast os is a ripped <a class="markup--anchor markup--p-anchor" href="http://www.raspbian.org/" data-href="http://www.raspbian.org/">raspbian</a> distribution with a user-friendly dashboard that you can use to install, buy (in development) and manage applications.</p>
 
-<h3 class="graf--h3">How do I make my own xway from a Raspberry Pi?</h3>
+<h3 class="graf--h3">How do I make my own Netbeast router from a Raspberry Pi?</h3>
 <p class="graf--p">The very basic setup is just a single Raspberry Pi, but to enjoy most of the beta version's features you may need all these…</p>
 
 <h4 class="graf--h4">Ingredients:</h4>
@@ -23,10 +23,10 @@
 
 </div>
 <figcaption class="imageCaption">2 WiFi Dongles, 1 SD/microSD card, 1 Raspberry Pi A/B/B+/2</figcaption></figure>
-<p class="graf--p">xway os distro — get it <a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" data-href="http://j.mp/xyos-for-rpi2">here</a>.</p>
+<p class="graf--p">Netbeast os distro — get it <a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" data-href="http://j.mp/xyos-for-rpi2">here</a>.</p>
 <p class="graf--p">[micro] SD/microSD card to install it. We recommend minimum a 4Gb card.</p>
-<p class="graf--p">One WiFi dongle. Make it two if you want to use xway as a network gateway.</p>
-<p class="graf--p">The Raspiberry Pi (any of models A/B/B+ (for xway os for Rpi 1) and model 2 (for xway os for Rpi2)</p>
+<p class="graf--p">One WiFi dongle. Make it two if you want to use the Netbeast router as a network gateway.</p>
+<p class="graf--p">The Raspiberry Pi (any of models A/B/B+ (for Netbeast os for Rpi 1) and model 2 (for Netbeast os for Rpi2)</p>
 
 <h4 class="graf--h4">Burn xyos image to SD (from Linux or Mac OS)</h4>
 <ul class="postList">
@@ -40,7 +40,7 @@
 # You will see your SD identifier. It should be something like
 # "mmcbl*" or "sd*", in Linux. From a macbook I can read 
 # "/dev/disks1" after formatting the SD with Disk Utility</pre>
-<p class="graf--p">2. Unmount partitions before burning the xway-os.img you downloaded from SourceForge [<a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" rel="nofollow" data-href="http://j.mp/xyos-for-rpi2">http://j.mp/xyos-for-rpi2</a>]. If you have more than one, unmount all of them.</p>
+<p class="graf--p">2. Unmount partitions before burning the Netbeast-os.img you downloaded from SourceForge [<a class="markup--anchor markup--p-anchor" href="http://j.mp/xyos-for-rpi2" rel="nofollow" data-href="http://j.mp/xyos-for-rpi2">http://j.mp/xyos-for-rpi2</a>]. If you have more than one, unmount all of them.</p>
 
 <pre class="graf--pre"># umount /dev/[partition identifier] identifier. In my case:
 umount /dev/disk1s1</pre>
@@ -58,8 +58,8 @@ umount /dev/disk1s1</pre>
 
 </div>
 </figure>
-<p class="graf--p" data-align="center">Welcome to xway :]</p>
-<p class="graf--p">If you are using one WiFi dongle you will be able to connect to your brand new xway through its PAN or <em class="markup--em markup--p-em">Personal Area Network. </em>You should see “netbeast-xy” at your wireless connection panel. Go ahead, the password its “xwayxway”. You should be able to change it as we have prepared several scripts and an awesome app to make it easier, but we’ll take a look on that later. If you also have it connected through ethernet you got a beautiful out-of-the-box WiFi repeater.</p>
+<p class="graf--p" data-align="center">Welcome to Netbeast :]</p>
+<p class="graf--p">If you are using one WiFi dongle you will be able to connect to your brand new Netbeast router through its PAN or <em class="markup--em markup--p-em">Personal Area Network. </em>You should see “netbeast-xy” at your wireless connection panel. Go ahead, the password its “netbeast”. You should be able to change it as we have prepared several scripts and an awesome app to make it easier, but we’ll take a look on that later. If you also have it connected through ethernet you got a beautiful out-of-the-box WiFi repeater.</p>
 
 <figure class="graf--figure">
 <div class="aspectRatioPlaceholder is-locked">
@@ -78,7 +78,7 @@ umount /dev/disk1s1</pre>
 <p class="graf--p">And, finally, in case you don’t have either an ethernet connection you can use xyos through its terminal connecting it a keyboard and a screen. You could also choose not to do any of this so you can have a geeky brick. Hurray!</p>
 
 <h3 class="graf--h3">Eat the dessert first.</h3>
-<p class="graf--p">If you are connected through “netbeast-xy” WiFi PAN you can open your favourite browser and type <a class="markup--anchor markup--p-anchor" href="http://home.xway" data-href="http://home.xway">http://home.xway</a> (you can fallback to it’s running ip in the <em class="markup--em markup--p-em">netbeast-xy</em> network: <a class="markup--anchor markup--p-anchor" href="http://10.0.0.1" data-href="http://10.0.0.1">http://10.0.0.1</a>, or the ip you found with nmap) and you should see a Dashboard like this one:</p>
+<p class="graf--p">If you are connected through “netbeast-xy” WiFi PAN you can open your favourite browser and type <a class="markup--anchor markup--p-anchor" href="http://home.netbeast" data-href="http://home.netbeast">http://home.netbeast</a> (you can fallback to it’s running ip in the <em class="markup--em markup--p-em">netbeast-xy</em> network: <a class="markup--anchor markup--p-anchor" href="http://10.0.0.1" data-href="http://10.0.0.1">http://10.0.0.1</a>, or the ip you found with nmap) and you should see a Dashboard like this one:</p>
 
 </div>
 <div class="section-inner sectionLayout--outsetColumn"><figure class="graf--figure postField--outsetCenterImage">
@@ -96,7 +96,7 @@ umount /dev/disk1s1</pre>
 <p class="graf--p">We wanted to make xyos useful even without the dashboard. Lots of times we want a light OS to develop or host services in a Rpi, but we rather find a distro heavy or lacking certain packages. We ensure a medium size distribution full of the most popular dev tools: python, nodejs and others.</p>
 <p class="graf--p">Connecting through ssh –or login with keyboard + screen– follows the same process as usual. We decided to keep the same username and password as with raspbian in order not to make you remember anything else. This user and pass is all over internet and makes us happy.</p>
 
-<pre class="graf--pre">ssh pi@home.xway # Or the ip you found before with nmap
+<pre class="graf--pre">ssh pi@home.netbeast # Or the ip you found before with nmap
 # username: pi
 # password: raspberry</pre>
 
@@ -117,7 +117,7 @@ umount /dev/disk1s1</pre>
 <h3 class="graf--h3" data-align="center">Thanks.</h3>
 <h4 class="graf--h4" data-align="center">Sincerely, the netBeast staff.</h4>
 <div class="graf--mixtapeEmbed"><a class="markup--anchor markup--mixtapeEmbed-anchor" title="https://sourceforge.net/projects/xyos/" href="https://sourceforge.net/projects/xyos/" data-href="https://sourceforge.net/projects/xyos/"><strong class="markup--strong markup--mixtapeEmbed-strong">xyos</strong>
-<em class="markup--em markup--mixtapeEmbed-em">Download xway os.</em>http://j.mp/xyos-for-rpi2</a></div>
+<em class="markup--em markup--mixtapeEmbed-em">Download Netbeast os.</em>http://j.mp/xyos-for-rpi2</a></div>
 <p class="graf--p">#startup #distro #beta #raspberry #raspbian #maker #iot #html5</p>
 <p class="graf--p">PS: If you had any problems or you find a mistake anywhere in this tutorial, please reach us through <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1JYmuqX" data-href="http://bit.ly/1JYmuqX">twitter</a>, <a class="markup--anchor markup--p-anchor" href="http://on.fb.me/1GoIhXH" data-href="http://on.fb.me/1GoIhXH">facebook</a>, <a class="markup--anchor markup--p-anchor" href="http://bit.ly/1I3mIhd" data-href="http://bit.ly/1I3mIhd">github</a> or this post.</p>
 <p class="graf--p">Written with ❤ by Luis F. Pinto &amp; <a class="markup--anchor markup--p-anchor" href="https://twitter.com/_jesusdario" data-href="https://twitter.com/_jesusdario">Jesús D. Rivera</a>. </p>
