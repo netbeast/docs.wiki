@@ -38,6 +38,8 @@ Next generation routers for IoT
 - [Update the dashboard](https://github.com/netbeast-co/router/wiki/How-to-update-the-dashboard)
 - [Create local DNS bindings](https://github.com/netbeast-co/router/wiki/Create-local-DNS-bindings)
 - [Notification service configuration](https://github.com/netbeast-co/router/wiki/Notification-Service-Configuration)
+- [What is Cross-Compilation?] (https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
+-[Cross-Compile Nodejs for OpenWRT] (https://github.com/netbeast-co/router/wiki/Cross-Compile-Nodejs-for-OpenWrt)
 
 ### Examples and developer stories
 - Notification service
