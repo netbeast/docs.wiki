@@ -1,4 +1,4 @@
-To install additional packages on when you are installing an app on xway you can place scripts in the <b>package.json</b> like during `npm install`.
+To install additional packages on when you are installing an app on Netbeast router you can place scripts in the <b>package.json</b> like during `npm install`.
 
 For example, to run `echo "Hello world"` on an installation all you need to do is having these lines into the <b>package.json</b> of your application:
 
