@@ -4,7 +4,7 @@ Trying to achieve true compatibility is the main objective of this project. We a
 Instead of establishing a protocol or bold rules for resource discovery (and since almost always it is going to be operated by a human) it has been preferred a database approach, more similar to a programable protocol like MQTT (described in the section 2.7) where actions are performed after the intents or messages there are available. Thus, it has been designed a flexible yet simple mechanism to simplify Remote Procedure Call on different resources that might be on heterogeneous locations. As it can be perceived, it is based on SNMP  methods to manage events and measurements, chaining resources within foreign keys in a database.
 
 ## Implementation
-As always, for modularity, this system will be implemented as an app that can be installed or uninstalled from xway, allowing developers to create their own solutions and stop or launch them. It consists on a SQLite database with a single table for resources (another table shall be appended for subscription). A resource is the group of actions that can be applied on the same topic and application. The same topic (lighting, for example) may have different resources, thus different apps, all with the same methods –actions– (turn on, turn off, change color).
+As always, for modularity, this system will be implemented as an app that can be installed or uninstalled from Netbeast router, allowing developers to create their own solutions and stop or launch them. It consists on a SQLite database with a single table for resources (another table shall be appended for subscription). A resource is the group of actions that can be applied on the same topic and application. The same topic (lighting, for example) may have different resources, thus different apps, all with the same methods –actions– (turn on, turn off, change color).
 
 ### Actions table
 
@@ -59,7 +59,7 @@ The API will be exposed as HTTP RESTful itself, but it will be offered a node.js
 
 #### Node.js wrapper for the resource  API example
 ```javascript
-var Resource = require(‘xy-resource’)
+var Resource = require(‘nb-resource’)
 
 Resource.get(‘presence’).at(‘Living Room’)
 .success(function(presence) {
