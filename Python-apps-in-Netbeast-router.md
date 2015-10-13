@@ -1,4 +1,4 @@
-This tutorial will show you how to adapt the base application created with the xway package manager. We are going to create a Python server that works as a xway application. We need to create the app base with <em><a href="https://github.com/netbeast-co/xway/wiki/Install-your-own-app-into-xway" target="_blank">xway package manager</a> and make some changes.</em>
+This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <em><a href="https://github.com/netbeast-co/router/wiki/Install-your-own-app-into-Netbeast-router" target="_blank">netbeast package manager</a> and make some changes.</em>
 <ul>
 	<li> Delete<em> node_modules</em> folder (not required but recommended).</li>
 	<li> Adapt <em>package.json </em>file.</li>
@@ -17,7 +17,7 @@ json{
 "start": "python server.py"              //change
 },
 "keywords": [
-"xway",
+"netbeast",
 "iot",
 "netbeast"
 ],
@@ -70,7 +70,7 @@ There are two major changes:
 
 ```
 
-2. xway´s apps need to be able to receive a port number from command line, so in this case, we included a parser.
+2. Netbeast´s apps need to be able to receive a port number from command line, so in this case, we included a parser.
 
 ```python
 
