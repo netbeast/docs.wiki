@@ -13,14 +13,14 @@ Modify DHCP server to assign ourselves as name authority, do: `nano /etc/dhcp/dh
 ```
 # in /etc/dhcp/dhcpd.conf:
 # option definitions common to all supported networks...
-option domain-name "home.xway";
+option domain-name "home.netbeast";
 option domain-name-servers 8.8.8.8, 8.8.4.4;
 
 # A slightly different configuration for an internal subnet.
 subnet 10.0.0.0 netmask 255.255.255.0 {
   range 10.0.0.2 10.0.0.254;
   option domain-name-servers 10.0.0.1;
-  option domain-name "home.xway";
+  option domain-name "home.netbeast";
   option routers 10.0.0.1;
   option broadcast-address 10.0.0.255;
   default-lease-time 600;
@@ -31,8 +31,8 @@ subnet 10.0.0.0 netmask 255.255.255.0 {
 Modify local available server list `/etc/resolv.conf` configuring our 
 domain name:
 ```
-domain home.xway
-search home.xway
+domain home.netbeast
+search home.netbeast
 nameserver 192.168.0.1
 ```
 
@@ -74,18 +74,18 @@ options {
 (Finally) modify BIND9 to add names and IPs to the database. Add the following to `/etc/bind/db.local`:
 ```
 $TTL  60480
-home.xway.     IN      A       10.0.0.1
+home.netbeast.     IN      A       10.0.0.1
 ```
 
 The next file to change, which we will also make changes for reverse DNS at the same time, is the `/etc/bind/named.conf.default-zones`. The line for the primary zone, which references the `/etc/bind/db.local` file must state your local domain in the quotes following the zone directive:
 ```
-zone “xway” {
+zone “netbeast” {
   type master;
   file “/etc/bind/db.local”;
 };
 ```
 
-Reset BIND and DHCP servers. As clients, reconnect to netbeast xway WiFi network to get the new DHCP settings.
+Reset BIND and DHCP servers. As clients, reconnect to netbeast WiFi network to get the new DHCP settings.
 
 ```
 service bind9 restart
