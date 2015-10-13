@@ -1,6 +1,6 @@
 #Iot in html5
 
-<a title="github repo" href="https://github.com/netbeast-co/nb-dashboard/tree/master/public">https://github.com/netbeast-co/nb-dashboard/tree/master/public</a>
+<a title="github repo" href="https://github.com/netbeast-co/nb-dashboard/tree/master/public">https://github.com/netbeast-co/dashboard/tree/master/public</a>
 
 This is a web panel from you can install, manage or publish IoT applications. Multiplatform.
 
