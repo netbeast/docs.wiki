@@ -1,14 +1,14 @@
-<p class="graf--p">It should be pretty straight forward if you are familiar to <a href="https://docs.npmjs.com/" target="_blank"><strong class="markup--strong markup--p-strong">npm</strong></a> and <a href="https://nodejs.org/documentation/" target="_blank"><strong class="markup--strong markup--p-strong">nodejs</strong></a>, but it won’t be really hard to follow the steps if you are new to this world. In case you do not know what the xway is, you can take a look over <a class="markup--anchor markup--p-anchor" href="https://github.com/netbeast-co/xway/wiki/Build-your-own-xway" data-href="https://medium.com/@netbeast/build-your-own-xway-e626d68977a8">this tutorial</a> or at <a class="markup--anchor markup--p-anchor" href="http://netbeast.co." data-href="http://netbeast.co.">http://netbeast.co</a>. <strong class="markup--strong markup--p-strong">You will be amazed</strong>.</p>
+<p class="graf--p">It should be pretty straight forward if you are familiar to <a href="https://docs.npmjs.com/" target="_blank"><strong class="markup--strong markup--p-strong">npm</strong></a> and <a href="https://nodejs.org/documentation/" target="_blank"><strong class="markup--strong markup--p-strong">nodejs</strong></a>, but it won’t be really hard to follow the steps if you are new to this world. In case you do not know what the Netbeast router is, you can take a look over <a class="markup--anchor markup--p-anchor" href="https://github.com/netbeast-co/router/wiki/Build-your-own-netbeast-router">this tutorial</a> or at <a class="markup--anchor markup--p-anchor" href="http://netbeast.co." data-href="http://netbeast.co.">http://netbeast.co</a>. <strong class="markup--strong markup--p-strong">You will be amazed</strong>.</p>
 
 <p class="graf--p">First you will need to install <strong class="markup--strong markup--p-strong">npm</strong> and <strong class="markup--strong markup--p-strong">nodejs</strong>, so I recommend you follow this <a class="markup--anchor markup--p-anchor" href="https://medium.com/@netbeast/write-asynchronous-code-like-a-boss-61aa3cb05d" data-href="https://medium.com/@netbeast/write-asynchronous-code-like-a-boss-61aa3cb05d">link</a>.</p>
 
 <p class="graf--p" data-align="center">Now you are ready to go.</p>
 
-<h4 class="graf--h4">Install xway package manager.</h4>
+<h4 class="graf--h4">Install netbeast package manager.</h4>
 
 <p class="graf--p">Open a terminal and type:</p>
 
-<pre class="graf--pre">npm install xway -g</pre>
+<pre class="graf--pre">npm install netbeast -g</pre>
 
 <p class="graf--p"><em class="markup--em markup--p-em">It is still in development but it allows you to publish in a snap your apps as you would do in </em>npm<em class="markup--em markup--p-em"> for your packages.</em></p>
 
@@ -16,11 +16,11 @@
 
 <p class="graf--p"><em class="markup--em markup--p-em">You may have to run this command as </em><strong class="markup--strong markup--p-strong"><em class="markup--em markup--p-em">sudo</em></strong><em class="markup--em markup--p-em">.</em></p>
 
-<pre class="graf--pre">xway new myapp</pre>
+<pre class="graf--pre">netbeast new myapp</pre>
 
 <p class="graf--p">It will populate a basic application skeleton, a <strong class="markup--strong markup--p-strong">server.js</strong> with an <strong class="markup--strong markup--p-strong">index.html </strong>in your current directory. The only requirement is to accept the port where it will operate as an argument.</p>
 
-<p class="graf--p">You can test your xway by running it doing:</p>
+<p class="graf--p">You can test your netbeast router by running it doing:</p>
 
 <pre class="graf--pre">cd myapp; node server.js --port 31416;</pre>
 
@@ -28,15 +28,15 @@
 
 <p class="graf--p">If you are at the parent directory run:</p>
 
-<pre class="graf--pre">xway pkg myapp</pre>
+<pre class="graf--pre">netbeast pkg myapp</pre>
 
 <p class="graf--p">Or, if you already are in the myapp directory:</p>
 
-<pre class="graf--pre">xway pkg .</pre>
+<pre class="graf--pre">netbeast pkg .</pre>
 
-<p class="graf--p">This command outputs a <em class="markup--em markup--p-em">myapp.tar.gz</em> file you can upload to the xway dashboard. You could also zip it manually and upload, it will also work fine.</p>
+<p class="graf--p">This command outputs a <em class="markup--em markup--p-em">myapp.tar.gz</em> file you can upload to the netbeast dashboard. You could also zip it manually and upload, it will also work fine.</p>
 
-<p class="graf--p" data-align="center">And you are done! Congratulations! You've just built your first xway app :]</p>
+<p class="graf--p" data-align="center">And you are done! Congratulations! You've just built your first netbeast app :]</p>
 
 <p class="graf--p">Now you can happily upload it to your device:</p>
 
@@ -48,7 +48,7 @@
 
 </div>
 
-<figcaption class="imageCaption">Go to your xway dashboard, at 10.0.0.1 or at http://xway.home</figcaption>
+<figcaption class="imageCaption">Go to your netbeast dashboard, at 10.0.0.1 or at http://home.netbeast</figcaption>
 
 </figure><figure class="graf--figure">
 
@@ -62,7 +62,7 @@
 
 </figure>
 
-<p class="graf--p">We will soon improve the tool so you can upload the application directly from command line, to your xway and to the app market.</p>
+<p class="graf--p">We will soon improve the tool so you can upload the application directly from command line, to your Netbeast router and to the app market.</p>
 
 <figure class="graf--figure">
 
