@@ -1,5 +1,5 @@
 ## An IoT cloud SaaS ##
-*thethings.io* is a cloud service that allows you to easily set up applications that share and publish data to a common panel. This way you can design xway applications that fit better into big organisations or cities, without worrying in building your own cloud counterpart or a complex p2p system onto xway.
+*thethings.io* is a cloud service that allows you to easily set up applications that share and publish data to a common panel. This way you can design netbeast applications that fit better into big organisations or cities, without worrying in building your own cloud counterpart or a complex p2p system onto the Netbeast router.
 
 thethings.iO has publish several node.js packages making it a seamless development experience if you already are familiar with the Netbeast Environment.
 
