@@ -1,4 +1,4 @@
-An xway app is basically an npm node.js package. To run a minimalist app you need to create a `package.json` and an entry point, lets call it `server.js`. <u>The entry point (`server.js` in this case) must be executable</u>.
+An Netbeast app is basically an npm node.js package. To run a minimalist app you need to create a `package.json` and an entry point, lets call it `server.js`. <u>The entry point (`server.js` in this case) must be executable</u>.
 
 ```
 ./myapp
@@ -10,9 +10,9 @@ In `package.json` you must specify the entry point at `main`field:
 
 ```
 {
-  "name": "xy-get-started",
+  "name": "nb-get-started",
   "version": "1.0.0",
-  "description": "A repo with code about how to make simple xway apps.",
+  "description": "A repo with code about how to make simple Netbeast apps.",
   "main": "server.js",
   "dependencies": {
     "colors": "^1.0.3",
@@ -28,7 +28,6 @@ In `package.json` you must specify the entry point at `main`field:
     "url": "https://github.com/netbeast-co/get-started"
   },
   "keywords": [
-    "xway",
     "iot",
     "netbeast",
     "netbeast.co"
@@ -62,7 +61,7 @@ Also if you want to run a service you may want to accept a port by parameters. Y
 
 /*
 * This is where all the magic happens.
-* The xway dashboard calls this script as is
+* The Netbeast dashboard calls this script as is
 * `node server.js --port <free port number>`
 * after that everyline here will be executed.
 *
@@ -80,7 +79,7 @@ function puts(error, stdout, stderr) { sys.puts(stdout) }
 
 var argv = require('minimist')(process.argv.slice(2)); // must-have package
 
-/* xyos apps need to accept the port to be launched by parameters */
+/* Netbeast os apps need to accept the port to be launched by parameters */
 port = argv.port;
 
 if(isNaN(port)) {
@@ -103,7 +102,7 @@ var server = app.listen(port, function () {
 });
 </pre>
 
-<p>The xy-dashboard will automatically find a free port and assign it to your application.</p>
+<p>The nb-dashboard will automatically find a free port and assign it to your application.</p>
 <p>Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.</p>
 <p>Written with ♥, by netBeast staff</p>
 
