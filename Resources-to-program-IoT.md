@@ -1,4 +1,4 @@
-This is a non-exhaustive list of resources you can use to develop xway apps. If you feel something is missing please comment this issue: https://github.com/netbeast-co/xway/issues/5.
+This is a non-exhaustive list of resources you can use to develop netbeast apps. If you feel something is missing please comment this issue: https://github.com/netbeast-co/xway/issues/5.
 
 ## Languages
 We currently only support <b>python</b> (for historical and practical reasons) and encourage the developing on <b>node.js</b>. It is possible then to program in <b>C++</b> and wrap it in javascript (or not) or <b>shell script</b> and run those scripts from python or any of the already mentioned languages.
