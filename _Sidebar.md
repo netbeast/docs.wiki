@@ -40,7 +40,7 @@ Next generation routers for IoT
 - [Notification service configuration](https://github.com/netbeast-co/router/wiki/Notification-Service-Configuration)
 - [What is Cross-Compilation? Example App] (https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
 - [Cross-Compile Nodejs for OpenWRT] (https://github.com/netbeast-co/router/wiki/Cross-Compile-Nodejs-for-OpenWrt)
-
+- [Cross-Compile NPM modules for OpenWRT] (https://github.com/netbeast-co/router/wiki/Cross-Compile-NPM-module)
 ### Examples and developer stories
 - Notification service
 - [thethings.io](https://github.com/netbeast-co/router/wiki/thethings.io-test-application)
