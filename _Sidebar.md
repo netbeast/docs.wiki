@@ -3,19 +3,19 @@ Next generation routers for IoT
 
 ### [Why the Netbeast?](https://github.com/netbeast-co/router/wiki/Why-router)
 
-###Sites
+##Sites
 * [Home](http://netbeast.co)
 * [Wiki](http://github.com/netbeast-co/router/wiki)
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
-###Netbeast for Raspberry Pi
+##Netbeast for Raspberry Pi
 * [Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 * [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
 * [Netbeast OS wireless connections](https://github.com/netbeast-co/docs/wiki/Connect-to-an-existing-network)
 * [How to create your own DNS bindings](https://github.com/netbeast-co/docs/wiki/Create-local-DNS-bindings)
 
-###Dashboard
+##Dashboard
 * [Get Netbeast Configuration](https://github.com/netbeast-co/docs/wiki/Get-Netbeast-router-configuration)
 * [How to install native packages on app installation](https://github.com/netbeast-co/docs/wiki/How-to-install-native-packages-on-app-installation)
 * [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
@@ -33,12 +33,12 @@ Next generation routers for IoT
 ##API
 * [Resources](https://github.com/netbeast-co/docs/wiki/Resources)
 
-###Features
+##Features
 * [MQTT-Mosquito](https://github.com/netbeast-co/docs/wiki/Notification-Service-Configuration)
 * [thethings.io-Integration](https://github.com/netbeast-co/docs/wiki/thethings.iO-integration)
  * [Test Application](https://github.com/netbeast-co/docs/wiki/thethings.io-test-application)
 
-###Others
+##Others
 * [Cross Compile Nodejs for OpenWRT-RPI2](https://github.com/netbeast-co/docs/wiki/Cross-Compile-Nodejs-for-OpenWrt)
 * [Cross Compile NPM modules](https://github.com/netbeast-co/docs/wiki/Cross-Compile-NPM-modules)
 * [Cross Compile Test App](https://github.com/netbeast-co/docs/wiki/Cross-compile-test-application)
