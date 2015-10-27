@@ -23,6 +23,9 @@ Next generation routers for IoT
 * [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
 * [How to update the dashboard](https://github.com/netbeast-co/docs/wiki/How-to-update-the-dashboard)
 
+##API
+* [Resources](https://github.com/netbeast-co/docs/wiki/Resources)
+
 ###Development Tools
 * [Resources to program IoT](https://github.com/netbeast-co/docs/wiki/Resources-to-program-IoT)
 * [Netbeast node apps](https://github.com/netbeast-co/docs/wiki/Netbeast-router-applications)
@@ -31,9 +34,6 @@ Next generation routers for IoT
 * [Connect to Netbeast via FTP on mac finder](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-FTP-using-mac-finder)
 * [How to configure SFTP-FTP server on NetbeastOS](https://github.com/netbeast-co/docs/wiki/Netbeast-router-SFTP-FTP-server-configuration)
 * [Work with Sublime text as SFTP-Client](https://github.com/netbeast-co/docs/wiki/Work-with-Sublime-text-as-a-SFTP-Client)
-
-##API
-* [Resources](https://github.com/netbeast-co/docs/wiki/Resources)
 
 ##Features
 * [MQTT-Mosquito](https://github.com/netbeast-co/docs/wiki/Notification-Service-Configuration)
