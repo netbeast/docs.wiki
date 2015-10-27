@@ -17,7 +17,7 @@ Next generation routers for IoT
 * [How to create your own DNS bindings](https://github.com/netbeast-co/docs/wiki/Create-local-DNS-bindings)
 
 ##Dashboard
-* [Starting Guide]()
+* [Starting Guide](https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide)
 * [Get Netbeast Configuration](https://github.com/netbeast-co/docs/wiki/Get-Netbeast-router-configuration)
 * [How to install native packages on app installation](https://github.com/netbeast-co/docs/wiki/How-to-install-native-packages-on-app-installation)
 * [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
