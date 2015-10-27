@@ -16,5 +16,3 @@ Resulting in:
 ```
 
 To see which routes are available you can visit http://home.netbeast/#/routes at your running router.
-
-![Routes Sample Screenshot](https://lh5.googleusercontent.com/jzZDcu17G-e_vRxZOWWTiW1gXiDC5rqzqO87UP69nfzuUVZHVFi9uGEh1aqn7TV7xQN3Aa6MPSmcq2k=w2506-h996-rw)
