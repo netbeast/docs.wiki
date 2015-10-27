@@ -10,12 +10,14 @@ Next generation routers for IoT
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
 ##Netbeast for Raspberry Pi
+* [Starting Guide]()
 * [Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 * [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
 * [Netbeast OS wireless connections](https://github.com/netbeast-co/docs/wiki/Connect-to-an-existing-network)
 * [How to create your own DNS bindings](https://github.com/netbeast-co/docs/wiki/Create-local-DNS-bindings)
 
 ##Dashboard
+* [Starting Guide]()
 * [Get Netbeast Configuration](https://github.com/netbeast-co/docs/wiki/Get-Netbeast-router-configuration)
 * [How to install native packages on app installation](https://github.com/netbeast-co/docs/wiki/How-to-install-native-packages-on-app-installation)
 * [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
