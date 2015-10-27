@@ -4,7 +4,7 @@ Next generation routers for IoT
 ### [Why the Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
 
 ##Sites
-* [Home](http://netbeast.co)
+* [WebSite](http://netbeast.co)
 * [Wiki](http://github.com/netbeast-co/router/wiki)
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
