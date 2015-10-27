@@ -22,42 +22,7 @@ Under Development
 
 ### Dashboard
 
-**Prerequisites**
-
-You need to install: 
-- [nodejs](https://nodejs.org/en/download/) 
-
-If you are running on linux based system just:
-```
-sudo apt-get install nodejs
-```
-- npm
-
-Once you install Nodejs, npm is included. 
-
-**Install Netbeast Dashboard**
-
-You can install our dashboard in your pc, and try how it looks. Open your terminal and run:
-
-```
-sudo npm install -g nb-dashboard
-```
-
-If no erro appears, you will have installed the **Netbeast Dashboard** successfully. Now, let's see how it looks like. Open a terminal and run:
-```
-nb-dashboard --port 3000
-```
-
-Then open your browser and type:
-```
-localhost:3000
-```
-
-And you will see the **Netbeast Dashboard** running on your pc. 
-
-[IMAGEN]
-
-If you want to see how to install an example application, go to our [WIKI](https://github.com/netbeast-co/docs/wiki) or just go to **Develope**r secction
+[UNDER DEVELOPMENT]
 
 ##Developer
 
