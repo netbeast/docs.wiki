@@ -1,50 +1,44 @@
 Next generation routers for IoT
 ![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)
 
-* [Home](http://github.com/netbeast-co/router/wiki)
-* [Site](http://netbeast.co)
+### [Why the Netbeast?](https://github.com/netbeast-co/router/wiki/Why-router)
+
+###Sites
+* [Home](http://netbeast.co)
+* [Wiki](http://github.com/netbeast-co/router/wiki)
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
-### [Why the Netbeast?](https://github.com/netbeast-co/router/wiki/Why-router)
-
-### Develop apps
-* [App structure](//github.com/netbeast-co/router/wiki/router-applications)
-* [SDK tools](//github.com/netbeast-co/xy-cli)
-* Dashboard API
-     * [Route based proxy](//github.com/netbeast-co/router/wiki/How-to-reach-your-running-app)
-
-### Collaborate
-> Fork any of our projects as [Dashboard](//github.com/netbeast-co/xy-dashboard) or [SDK Client]
-> (//github.com/netbeast-co/xy-cli), create a new **branch** and the ask por a **pull request**.
-
-### Operative system design
-* User Interface
+###Netbeast for Raspberry Pi
 * [Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
-* Dashboard implementation
-* Applications
-* [Resources](https://github.com/netbeast-co/router/wiki/Resources)
-* IPC (Inter-Process Communications)
-* M2M communications
+* [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
+* [Netbeast OS wireless connections](https://github.com/netbeast-co/docs/wiki/Connect-to-an-existing-network)
+* [How to create your own DNS bindings](https://github.com/netbeast-co/docs/wiki/Create-local-DNS-bindings)
 
-### Hardware and compatibility
-* Available platforms
-* Interfaces
-* Domotics protocols
+###Dashboard
+* [Get Netbeast Configuration](https://github.com/netbeast-co/docs/wiki/Get-Netbeast-router-configuration)
+* [How to install native packages on app installation](https://github.com/netbeast-co/docs/wiki/How-to-install-native-packages-on-app-installation)
+* [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
+* [How to update the dashboard](https://github.com/netbeast-co/docs/wiki/How-to-update-the-dashboard)
 
-### Guides
-- [Install an app on router](https://github.com/netbeast-co/router/wiki/Install-your-own-app-into-router)
-- [Build your own](https://github.com/netbeast-co/router/wiki/Build-your-own-router)
-- [Update the dashboard](https://github.com/netbeast-co/router/wiki/How-to-update-the-dashboard)
-- [Create local DNS bindings](https://github.com/netbeast-co/router/wiki/Create-local-DNS-bindings)
-- [Notification service configuration](https://github.com/netbeast-co/router/wiki/Notification-Service-Configuration)
-- [What is Cross-Compilation? Example App] (https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
-- [Cross-Compile Nodejs for OpenWRT] (https://github.com/netbeast-co/router/wiki/Cross-Compile-Nodejs-for-OpenWrt)
-- [Cross-Compile NPM modules for OpenWRT] (https://github.com/netbeast-co/router/wiki/Cross-Compile-NPM-modules)
+###Development Tools
+* [Resources to program IoT](https://github.com/netbeast-co/docs/wiki/Resources-to-program-IoT)
+* [Netbeast node apps](https://github.com/netbeast-co/docs/wiki/Netbeast-router-applications)
+* [Netbeast python apps](https://github.com/netbeast-co/docs/wiki/Python-apps-in-Netbeast-router)
+* [Connect to Netbeast via FileZilla-SFTP-FTP](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-FileZilla-SFTP-FTP-client)
+* [Connect to Netbeast via FTP on mac finder](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-FTP-using-mac-finder)
+* [How to configure SFTP-FTP server on NetbeastOS](https://github.com/netbeast-co/docs/wiki/Netbeast-router-SFTP-FTP-server-configuration)
+* [Work with Sublime text as SFTP-Client](https://github.com/netbeast-co/docs/wiki/Work-with-Sublime-text-as-a-SFTP-Client)
 
-### Examples and developer stories
-- Notification service
-- [thethings.io](https://github.com/netbeast-co/router/wiki/thethings.io-test-application)
-- Slideshow streaming
-- Presence detector
-- Local net hard drive
+##API
+* [Resources](https://github.com/netbeast-co/docs/wiki/Resources)
+
+###Features
+* [MQTT-Mosquito](https://github.com/netbeast-co/docs/wiki/Notification-Service-Configuration)
+* [thethings.io-Integration](https://github.com/netbeast-co/docs/wiki/thethings.iO-integration)
+ * [Test Application](https://github.com/netbeast-co/docs/wiki/thethings.io-test-application)
+
+###Others
+* [Cross Compile Nodejs for OpenWRT-RPI2](https://github.com/netbeast-co/docs/wiki/Cross-Compile-Nodejs-for-OpenWrt)
+* [Cross Compile NPM modules](https://github.com/netbeast-co/docs/wiki/Cross-Compile-NPM-modules)
+* [Cross Compile Test App](https://github.com/netbeast-co/docs/wiki/Cross-compile-test-application)
