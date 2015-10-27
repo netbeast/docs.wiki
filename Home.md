@@ -21,6 +21,10 @@ This is an Operative system based on Linux Distribution for RPI. You can install
 Under Development
 
 ### Dashboard
+---Define---
+
+If you want to know more about the Netbeast Dashboard, go to the [Dashboard Starting Guide](https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide)
+
 
 [UNDER DEVELOPMENT]
 
@@ -29,41 +33,6 @@ Under Development
 As developer, you can access to our full project documentation [WIKI](https://github.com/netbeast-co/docs/wiki)
 
 You can also join the **Netbeast community** [Netbeast](http://bit.ly/1FfOLZS)
-
-###Install an Example application
-
-If you haven't installed the **Netbeast Dashboard** yet, go to **Install Netbeast Dashboard** secction and go for it. 
-
-In other case, we will show you how to install an application and run it in the dashboard
-
-- First one, download an example application.
-You can do this running on a terminal
-
-```
-npm install -g netbeast
-netbeast new app
-netbeast package app
-```
-
-A new folder named "app" and a folder named "app.tar.gz" will appear. 
-
-Now run the dashboard on the terminal
-```
-nb-dashboard
-```
-Open your browser and type:
-```
-localhost:3000
-```
-And finally just, drag and drop the folder "app.tar.gz" to the dashboard like this:
-
-[IMAGEN]
-
-Then, you will have installed your app succesfully. Now run it going to this, 
-
-[IMAGEN]
-
-And you will see our "Netbeast Hello World" APP.
 
 
 ## Wiki
