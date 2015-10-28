@@ -2,6 +2,11 @@
 
 In this starting guide, we will explain what is the Netbeast Dashboard and how to install it. We will also show how to install your first application in the dashboard.
 
+- [What is the Netbeast Dashboard](#What)
+- [How to install the dashboard](#Install)
+- [How to install an example application](#Example)
+
+<a name="What">
 ###What is the Netbeast Dashboard
 
 This is a web panel from you can install, manage or publish IoT applications. For Linux + node.js.
@@ -21,6 +26,7 @@ sudo apt-get install nodejs
 
 Once you install Nodejs, npm is included. 
 
+<a name="Install">
 **Install Netbeast Dashboard**
 
 You can install our dashboard in your pc, and try how it looks. Open your terminal and run:
@@ -45,6 +51,7 @@ And you will see the **Netbeast Dashboard** running on your pc.
 
 If you want to see how to install an example application, go to our [WIKI](https://github.com/netbeast-co/docs/wiki) or just go to **Develope**r section
 
+<a name="Example">
 ###Install an Example application
 
 If you haven't installed the **Netbeast Dashboard** yet, go to **Install Netbeast Dashboard** secction and go for it. 
