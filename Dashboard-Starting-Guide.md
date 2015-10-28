@@ -86,3 +86,7 @@ Then, you will have installed your app succesfully. Now run it going to this,
 [IMAGEN]
 
 And you will see our "Netbeast Hello World" APP.
+
+##CONTACT
+
+Netbeast: http://netbeast.co / staff@netbeast.co
