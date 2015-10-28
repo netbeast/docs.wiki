@@ -4,7 +4,7 @@ In this starting guide, we will explain what is the Netbeast Dashboard and how t
 
 ###What is the Netbeast Dashboard
 
-[Definición]
+This is a web panel from you can install, manage or publish IoT applications. For Linux + node.js.
 
 ###How to install the dashboard
 
@@ -79,4 +79,3 @@ Then, you will have installed your app succesfully. Now run it going to this,
 [IMAGEN]
 
 And you will see our "Netbeast Hello World" APP.
-
