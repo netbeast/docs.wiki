@@ -11,6 +11,7 @@ In this starting guide, we will explain what is the Netbeast Dashboard and how t
 
 This is a web panel from you can install, manage or publish IoT applications. For Linux + node.js.
 
+<a name="Install">
 ###How to install the dashboard
 
 **Prerequisites**
@@ -26,7 +27,6 @@ sudo apt-get install nodejs
 
 Once you install Nodejs, npm is included. 
 
-<a name="Install">
 **Install Netbeast Dashboard**
 
 You can install our dashboard in your pc, and try how it looks. Open your terminal and run:
