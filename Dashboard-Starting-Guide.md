@@ -54,7 +54,7 @@ If you want to see how to install an example application, go to our [WIKI](https
 <a name="Example">
 ###Install an Example application
 
-If you haven't installed the **Netbeast Dashboard** yet, go to **Install Netbeast Dashboard** secction and go for it. 
+If you haven't installed the **Netbeast Dashboard** yet, go to [Install Netbeast Dashboard](#Install) secction and go for it. 
 
 In other case, we will show you how to install an application and run it in the dashboard
 
