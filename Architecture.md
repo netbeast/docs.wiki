@@ -12,10 +12,13 @@ Node.js applications are **auto-contained**. That means that they hold all their
 
 However, since they are auto-contained they are intense in disk space. Which may not be relevant on a desktop environment but that is in embedded platforms or portable devices. For this we have to provide a mechanism so _apps reuse dependences whenever there are no conflicts_. In this case –as show on the figure– JS libraries are stored within root node.js environment and reached through simbolic links during app installation.
 
-#Contact
+##Contact
+* Visit our site [https://netbeast.co](https://netbeast.co)
+* Mail us: staff [at] netbeast.co
+* Report a bug or enter discussion at [issues](https://github.com/netbeast-co/docs/issues)
+* Other resources: [Dashboard](https://github.com/netbeast-co/dashboard), Netbeast [API](https://github.com/netbeast-co/API)
 
-
-#References
+##References
 
 * [Nodejs](https://nodejs.org/en/)
 * [Debian](https://www.debian.org/index.es.html)
