@@ -1,4 +1,6 @@
-An Netbeast app is basically an npm node.js package. To run a minimalist app you need to create a `package.json` and an entry point, lets call it `server.js`. <u>The entry point (`server.js` in this case) must be executable</u>.
+
+An Netbeast app is basically an npm node.js package. To run a minimalist app you need to create a `package.json` and an entry point, lets call it `server.js`. 
+The entry point (`server.js` in this case) must be executable.
 
 ```
 ./myapp
@@ -44,9 +46,9 @@ In `package.json` you must specify the entry point at `main`field:
 ```
 
 To make `server.js` executable you must run:
-<pre class="prettyprint">
+```
     chmod +x server.js
-</pre>
+```
 
 And append a shebang at the very beginning of the file
 ```
@@ -55,7 +57,7 @@ And append a shebang at the very beginning of the file
 
 Also if you want to run a service you may want to accept a port by parameters. You can find a sample app at https://github.com/netbeast-co/get-started, the code inside `server.js` looks like this:
 
-<pre class="prettyprint">
+```javascript
 #!/usr/bin/env node
 
 // server.js
@@ -102,9 +104,6 @@ var server = app.listen(port, function () {
   console.log('Example app listening at http://%s:%s', host, port);
 
 });
-</pre>
+```
 
-<p>The nb-dashboard will automatically find a free port and assign it to your application.</p>
-<p>Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.</p>
-<p>Written with ♥, by netBeast staff</p>
-
+The nb-dashboard will automatically find a free port and assign it to your application.
