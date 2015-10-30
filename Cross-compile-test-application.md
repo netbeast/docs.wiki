@@ -152,7 +152,7 @@ You have cross-compiled your first application successfully.
 
 ### Cross-Compilation with OpenWRT toolchain
 
-We have to choose the gcc compiler. This is used for compiling C applications
+We have to choose the gcc compiler. As we said before, it is used for compiling C applications
 ```
 openwrt/staging_dir/toochain-NAMEOFYOURARCHITETURE--SOMESTUFF/bin/yoursystem-gcc -static hello_world.c 
 ```
