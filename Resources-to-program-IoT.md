@@ -6,7 +6,7 @@ This is a non-exhaustive list of resources you can use to develop netbeast apps.
 
 <a name="Lang">
 ## Languages
-We currently only support <b>python</b> (for historical and practical reasons) and encourage the developing on <b>node.js</b>. It is possible then to program in <b>C++</b> and wrap it in javascript (or not) or <b>shell script</b> and run those scripts from python or any of the already mentioned languages.
+We currently only support **python** (for historical and practical reasons) and encourage the developing on **node.js**. It is possible then to program in **C++** and wrap it in javascript (or not) or **shell script** and run those scripts from python or any of the already mentioned languages.
 
 <a name="Node">
 ## Interesting Node packages for IoT
