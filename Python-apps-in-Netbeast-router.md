@@ -1,8 +1,9 @@
-This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <a href="https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide" target="_blank">netbeast package manager</a> and make some changes.
-- Delete node_modules folder (not required but recommended).</li>
-- Adapt <em>package.json </em>file.</li>
-```
+This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <a href="https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide" target="_blank">**netbeast package manager**</a> and make some changes.
 
+- Delete **node_modules** folder (not required but recommended).
+- Adapt **package.json** file.
+
+```
 json{
 
 "name": "pythonServer",
@@ -24,9 +25,9 @@ json{
 }
 
 ```
-<ul>
-	<li>Create the server.</li>
-</ul>
+
+- Create the server.
+
 ```python
 
 #!/usr/bin/env python
@@ -60,18 +61,15 @@ There are two major changes:
 
 1. Shebang has changed.
 
-```bash
-
+```
 #!/usr/bin/env node    //before
 
 #!/usr/bin/env python  //after
-
 ```
 
 2. Netbeast´s apps need to be able to receive a port number from command line, so in this case, we included a parser.
 
-```python
-
+```
 from optparse import OptionParser
 
 [...]
@@ -82,11 +80,10 @@ parser.add_option("--port",
 action="store", type="int", dest="port", default=50052,
 help="set server port")
 (options, args) = parser.parse_args()
-
 ```
 
 Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.
 
 &nbsp;
 
-<p>Written with ♥, by Luis F. Pinto</p>
+Written with ♥, by Luis F. Pinto
