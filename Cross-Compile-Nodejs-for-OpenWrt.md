@@ -1,15 +1,18 @@
 # How to cross compile Nodejs for OpenWRT
 
-## 1. Summary
-
 In this guide, we will explain how to compile Nodejs for any cpu-architecture supported.
 
-We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I recommend reading this useful [guide](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application) where that tool is introduced if you haven't done it yet.
+We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I recommend reading this useful [guide](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application) where that tool is introduced.
+
+- [Prerequisites](#pre)
+- [Cross-compiling](#cc)
+- [Testing](#testing)
 
 ***
 
-
-##2. Prerequisites
+<a name="pre">
+## Prerequisites
+</a>
 
 **Option 1**: You should have downloaded and compiled the **OpenWRT Toolchain** according to your cpu-architecture. 
 
@@ -17,7 +20,9 @@ We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I re
 
 ***
 
-## 3. Cross Compiling
+<a name="cc">
+## Cross Compiling
+</a>
 
 * Firstly, We need to download node source files. 
 
@@ -72,7 +77,9 @@ make
 
 * If all went fine, you will get your compiled version of nodejs in node/out/Release/node
 
-## 4. Test
+<a name="testing">
+## Testing
+</a>
 
 Copy node file to your OpenWRT device and execute
 ```
@@ -83,7 +90,3 @@ console.log("Hello Netbeast Wolrd")
 * You will see "Hello Netbeast World" on the terminal.
 
 * You have cross compiled NodeJS successfully.
-
-##CONTACT
-
-Netbeast: http://netbeast.co / staff@netbeast.co
