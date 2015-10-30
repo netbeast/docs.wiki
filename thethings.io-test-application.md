@@ -59,7 +59,7 @@ Now, we are ready to start coding.
 
 ***
 
-<a name="coding>
+<a name="coding">
 ## 3. CODING
 </a>
 
@@ -182,7 +182,7 @@ This app will read Wemo switch status each second from thethings.io cloud.
 
 ***
 
-<a name="testing>
+<a name="testing">
 ## 4. TESTING
 </a>
 
