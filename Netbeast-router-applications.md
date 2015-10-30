@@ -2,8 +2,10 @@ An Netbeast app is basically an npm node.js package. To run a minimalist app you
 
 ```
 ./myapp
-+-- package.json
-+-- server.js
+    |-- index.html
+    |-- server.js
+    |-- package.json
+    |-- node_modules/
 ```
 
 In `package.json` you must specify the entry point at `main`field:
