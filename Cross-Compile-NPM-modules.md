@@ -8,7 +8,7 @@ We will use the *OpenWRT Toolchain*. Before continuing, I recommend reading thes
 
 [What is Cross-Compilation?](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
 
-* **Listen Up!** : Not all npm modules need to be cross compiled. 
+**Listen Up!** : Not all npm modules need to be cross compiled. 
 
 - [Prerequisites](#pre)
 - [Coss-compiling npm modules](#cc)
