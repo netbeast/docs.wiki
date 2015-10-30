@@ -1,8 +1,8 @@
 #System Architecture
 
 Given that we are looking forward enjoying a complete operative system and not a certain firmware it is logic to choose Linux as base for building upon: open source, thousands of packages and base for other popular systems as OpenWRT or  WebOS.
-Therefore  we will build upon a Debian headless1 distribution because it is lightweight and greatly maintained by a vibrant community. Also it is supported by a huge range of processors and counts with numerous drivers for different hardware.
-This way Linux would take care of forwarding, radio, process scheduling and security, while the rest of the OS can be exclusively developed for performance and applications. Not only this, but we could count on great tools as **iptables** to play as firewall on different configurations.
+Therefore  we will build upon a **Debian** headless1 distribution because it is lightweight and greatly maintained by a vibrant community. Also it is supported by a huge range of processors and counts with numerous drivers for different hardware.
+This way **Linux** would take care of forwarding, radio, process scheduling and security, while the rest of the OS can be exclusively developed for performance and applications. Not only this, but we could count on great tools as **iptables** to play as firewall on different configurations.
 
 ![xway os arch](https://lh3.googleusercontent.com/-K0OGZZBbW-Q/VdRHBMJNiYI/AAAAAAAAAH4/cjDaGwgB3kw/w713-h471-no/arch.png)
 
