@@ -1,8 +1,6 @@
-This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <em><a href="https://github.com/netbeast-co/router/wiki/Install-your-own-app-into-Netbeast-router" target="_blank">netbeast package manager</a> and make some changes.</em>
-<ul>
-	<li> Delete<em> node_modules</em> folder (not required but recommended).</li>
-	<li> Adapt <em>package.json </em>file.</li>
-</ul>
+This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <a href="https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide" target="_blank">netbeast package manager</a> and make some changes.
+- Delete node_modules folder (not required but recommended).</li>
+- Adapt <em>package.json </em>file.</li>
 ```
 
 json{
