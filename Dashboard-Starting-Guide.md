@@ -5,7 +5,6 @@ In this starting guide, we will explain what is the Netbeast Dashboard and how t
 - [What is the Netbeast Dashboard](#What)
 - [How to install the dashboard](#Install)
 - [How to install an example application](#Example)
-- [Contact](#Contact)
 
 <a name="What">
 ##What is the Netbeast Dashboard
@@ -87,10 +86,3 @@ Then, you will have installed your app succesfully. Now run it going to this,
 [IMAGEN]
 
 And you will see our "Netbeast Hello World" APP.
-
-<a name="Contact">
-##Contact
-* Visit our site [https://netbeast.co](https://netbeast.co)
-* Mail us: staff [at] netbeast.co
-* Report a bug or enter discussion at [issues](https://github.com/netbeast-co/docs/issues)
-* Other resources: [Dashboard](https://github.com/netbeast-co/dashboard), Netbeast [API](https://github.com/netbeast-co/API)
