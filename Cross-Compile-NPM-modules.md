@@ -1,25 +1,31 @@
 # How to cross compile NPM modules for OpenWRT
 
-## 1. Summary
+In this guide, we will explain how to compile *npm modules* for any cpu-architecture supported by node js.
 
-In this guide, we will explain how to compile NPM modules for any cpu-architecture supported by Nodejs.
-
-We will use the OpenWRT Toolchain. Before continuing, I recommend reading these useful guides:
+We will use the *OpenWRT Toolchain*. Before continuing, I recommend reading these useful guides:
 
 [Cross Compile Nodejs](https://github.com/netbeast-co/router/wiki/Cross-Compile-Nodejs-for-OpenWrt)
 
 [What is Cross-Compilation?](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
 
-* **Listen Up!** : Not all npm module need to be cross compiled. 
+* **Listen Up!** : Not all npm modules need to be cross compiled. 
 
-## 2. Prerequisites
+- [Prerequisites](#pre)
+- [Coss-compiling npm modules](#cc)
+- [Testing](#test)
+
+<a name="pre">
+## Prerequisites
+</a>
 
 You will need: 
 * OpenWRT tool chain compiled according to your cpu architecture. If you haven't done yet. Go [here](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
 
 * One pc with npm installed. 
 
-## 3. Cross-Compiling NPM module
+<a name="cc">
+## Cross-compiling NPM modules
+</a>
 
 * Firstly, we need to define some global variables like this:
 ```
@@ -36,12 +42,10 @@ npm --arch=<name> install <npm module>
 
 * If all went file, you will have your npm module cross-compiled.
 
-## 4. Test
+<a name="test">
+## Testing
+</a>
 
 Copy the npm module cross compiled to your device and create one app in order to test it. 
 
 If there are no errors, you have cross compiled your npm module successfully.
-
-## CONTACT
-
-Netbeast: http://netbeast.co / staff@netbeast.co
