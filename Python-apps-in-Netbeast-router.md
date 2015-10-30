@@ -1,4 +1,4 @@
-This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <a href="https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide" target="_blank">**netbeast package manager**</a> and make some changes.
+This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with [**netbeast package manager**](https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide) and make some changes.
 
 - Delete **node_modules** folder (not required but recommended).
 
@@ -84,5 +84,3 @@ help="set server port")
 ```
 
 Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.
-
-Written with ♥, by Luis F. Pinto
