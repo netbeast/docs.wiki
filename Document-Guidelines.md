@@ -18,6 +18,7 @@ All documents must include:
 1. **Graphic assets** or **previews** if they are suitable. It is better to _see_ the result in order understand what is the document for.
 1. **Body** that encloses the information that is relevant to the section. <u>Code samples must be linked to their corresponding repo document</u> if existing. 
 1. **How to collaborate** or make further advance in that direction. <u>Pull requests must be asked to the reader</u> if there is something that might be improved.
+1. **Contact** with the fields in the [contact section below](#contact)
 1. **References** which tutorials or info have been followed. 
 
 They also should be as short and concrete as possible and gather a unit of information. If you feel that something is fuzzy, invite readers to conversation in gitter! [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/netbeast-co/xway?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
@@ -29,5 +30,14 @@ For readability we chose a most modern and responsible standard. No semicolons. 
 
 ### When done writing a document, add its link to the side bar index. 
 An index should also soon be included in main README.md of all NetBeast repos.
+
+<a name="contact">
+### Contact
+* Visit our site [https://netbeast.co](https://netbeast.co)
+* Mail us: staff [at] netbeast.co
+* Report a bug or enter discussion at [issues](https://github.com/netbeast-co/docs/issues)
+* Other resources: [Dashboard](https://github.com/netbeast-co/dashboard), Netbeast [API](https://github.com/netbeast-co/API)
+
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/netbeast-co/xway?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 <small> 🍺 And try not to write too much while drunk <small>
