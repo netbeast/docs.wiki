@@ -10,7 +10,7 @@
 
 ##Netbeast for Raspberry Pi
 * [Starting Guide]
-* [Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
+* [System Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 * [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
 * [Netbeast OS wireless connections](https://github.com/netbeast-co/docs/wiki/Connect-to-an-existing-network)
 * [How to create your own DNS bindings](https://github.com/netbeast-co/docs/wiki/Create-local-DNS-bindings)
@@ -35,7 +35,6 @@
 * [Work with Sublime text as SFTP-Client](https://github.com/netbeast-co/docs/wiki/Work-with-Sublime-text-as-a-SFTP-Client)
 
 ##Features
-* [MQTT-Mosquito](https://github.com/netbeast-co/docs/wiki/Notification-Service-Configuration)
 * [thethings.io-Integration](https://github.com/netbeast-co/docs/wiki/thethings.iO-integration)
  * [Test Application](https://github.com/netbeast-co/docs/wiki/thethings.io-test-application)
 
