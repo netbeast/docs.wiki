@@ -19,15 +19,15 @@ We will use the *OpenWRT Toolchain*. Before continuing, I recommend reading thes
 </a>
 
 You will need: 
-* OpenWRT tool chain compiled according to your cpu architecture. If you haven't done yet. Go [here](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
+* *OpenWRT tool chain* compiled according to your cpu architecture. If you haven't done yet. Go [here](https://github.com/netbeast-co/router/wiki/Cross-compile-test-application)
 
-* One pc with npm installed. 
+* To have <a href="http://npmjs.com">*npm*</a> installed. 
 
 <a name="cc">
 ## Cross-compiling NPM modules
 </a>
 
-* Firstly, we need to define some global variables like this:
+* Firstly, we need to define some global variables:
 ```
 export CC=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-gcc
 export CXX=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-g++
@@ -40,12 +40,12 @@ cd folder_name
 npm --arch=<name> install <npm module>
 ```
 
-* If all went file, you will have your npm module cross-compiled.
+* If all went well, you will have your npm module cross-compiled.
 
 <a name="test">
 ## Testing
 </a>
 
-Copy the npm module cross compiled to your device and create one app in order to test it. 
+Copy the cross compiled npm module to your device and create one app in order to test it. 
 
 If there are no errors, you have cross compiled your npm module successfully.
