@@ -1,18 +1,27 @@
-# Cloud integration with thethings.io
+# Cloud integration with thethings.io #
 
-## 1. SUMMARY
-
-In this file, we will explain how to manage smart things (in this case a belkin wemo switch) using thethings.io cloud service. 
+In this small guide, we will explain how to manage smart things (in this case a belkin wemo switch) using thethings.io cloud service. 
 
 We will create a simple application which can turn on/off the wemo switch and send its status to the cloud. We will also be able to read the Wemo switch's status using thethings.io's cloud services.
 
-***
+- [Set up](#setup)
+ - [thethings.io cloud](#cloud)
+ - [Development environment](#env) 
+- [Coding](#coding)
+ - [config.json](#config)
+ - [server.js](#server)
+ - [server2.js](#server2)
+- [Testing](#testing)
 
+<a name="setup">
 ## 2. SET UP
+</a>
 
 We will need to set up thethings.io cloud and the development environment.
 
+<a name="cloud">
 ### 1. thethings.io cloud
+</a>
 
 First of all, we need to create an account on thethings.io. You can do that here : [Create an account ](https://panel.thethings.io/#/register)
 
@@ -24,7 +33,9 @@ As soon as you get your thing token code, you'll be ready for the next step.
 
 ***
 
+<a name="env">
 ### 2. development environment. 
+</a>
 
 We have to configure the development environment. 
 
@@ -48,7 +59,9 @@ Now, we are ready to start coding.
 
 ***
 
+<a name="coding>
 ## 3. CODING
+</a>
 
 Once you have created an app, a server.js file while have been created. This is our main backend file where we will put all the code. 
 
@@ -58,7 +71,9 @@ We also need to create a config.json file. Here we will type our thing token pre
 
 ***
 
+<a name="config">
 ### config.json
+</a>
 
 ```
 {
@@ -68,7 +83,9 @@ We also need to create a config.json file. Here we will type our thing token pre
 
 ***
 
+<a name="server">
 ### server.js 
+</a>
 
 In this file, we will create an application which is able to turn on/off the Wemo switch and also we will write that value (on/off) on thethings.io cloud service.
 
@@ -132,7 +149,9 @@ This app will write Wemo switch status each second on thethings.io cloud.
 
 ***
 
+<a name="server2">
 ### server2.js 
+</a>
 
 In this file, we will create an application which is able to read the object value with key 'status' from thethings.io cloud service.
 
@@ -163,7 +182,9 @@ This app will read Wemo switch status each second from thethings.io cloud.
 
 ***
 
+<a name="testing>
 ## 4. TESTING
+</a>
 
 1. Open one terminal and type 
 
@@ -178,13 +199,3 @@ Also Wemo switch will turn on/off. It depends on the value that you are sending.
 2. Open a second terminal and type server2.js
 
 You will receive the data from thethings.io cloud
-
-***
-
-##CONTACT
-
-Netbeast: http://netbeast.co  /staff@netbeast.co
-
-Thethings.io: https://thethings.io
-
-* Be brave and make your own apps. We are looking forward to checking the incredible things you make!
