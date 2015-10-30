@@ -32,7 +32,7 @@ For readability we chose a most modern and responsible standard. No semicolons. 
 An index should also soon be included in main README.md of all NetBeast repos.
 
 <a name="contact">
-### Contact
+## Contact
 * Visit our site [https://netbeast.co](https://netbeast.co)
 * Mail us: staff [at] netbeast.co
 * Report a bug or enter discussion at [issues](https://github.com/netbeast-co/docs/issues)
