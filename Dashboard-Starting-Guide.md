@@ -88,5 +88,7 @@ Then, you will have installed your app succesfully. Now run it going to this,
 And you will see our "Netbeast Hello World" APP.
 
 ##Contact
-
-Netbeast: http://netbeast.co / staff@netbeast.co
+* Visit our site [https://netbeast.co](https://netbeast.co)
+* Mail us: staff [at] netbeast.co
+* Report a bug or enter discussion at [issues](https://github.com/netbeast-co/docs/issues)
+* Other resources: [Dashboard](https://github.com/netbeast-co/dashboard), Netbeast [API](https://github.com/netbeast-co/API)
