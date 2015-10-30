@@ -1,6 +1,7 @@
 This tutorial will show you how to adapt the base application created with the netbeast package manager. We are going to create a Python server that works as a netbeast application. We need to create the app base with <a href="https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide" target="_blank">**netbeast package manager**</a> and make some changes.
 
 - Delete **node_modules** folder (not required but recommended).
+
 - Adapt **package.json** file.
 
 ```
@@ -59,7 +60,7 @@ httpd.serve_forever()
 
 There are two major changes:
 
-1. Shebang has changed.
+- Shebang has changed.
 
 ```
 #!/usr/bin/env node    //before
@@ -67,7 +68,7 @@ There are two major changes:
 #!/usr/bin/env python  //after
 ```
 
-2. Netbeast´s apps need to be able to receive a port number from command line, so in this case, we included a parser.
+- Netbeast´s apps need to be able to receive a port number from command line, so in this case, we included a parser.
 
 ```
 from optparse import OptionParser
