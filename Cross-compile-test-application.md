@@ -6,12 +6,12 @@ Secondly, We will create a very simple example, a "Hello World" application.
 - [About Cross-compilation](#about)
 - ["Hello Netbeast World" example application](#hello)
  - [Source file](#src)
- - [Cross-compiler](#ccr)
-  - [RPi toolchain](#ccrpi)
-  - [OpenWRT toolchain](#ccrow)
- - [Cross-compilation](#cc)
-  - [Cross-compilation with RPi toolchain](#ccpi)
-  - [Cross-compilation with OpenWRT toolchain](#ccow)
+- [Cross-compiler](#ccr)
+ - [RPi toolchain](#ccrpi)
+ - [OpenWRT toolchain](#ccrow)
+- [Cross-compilation](#cc)
+ - [Cross-compilation with RPi toolchain](#ccpi)
+ - [Cross-compilation with OpenWRT toolchain](#ccow)
 
 ***
 
