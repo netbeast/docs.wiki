@@ -85,6 +85,4 @@ help="set server port")
 
 Any doubt reach us at @netbeast_co (twitter) or staff [at] netbeast.co.
 
-&nbsp;
-
 Written with ♥, by Luis F. Pinto
