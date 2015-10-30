@@ -100,4 +100,4 @@ rl.on('line', function (cmd) {
 
 ### Wrap-up and useful stuff ###
 
-There is so much more that you can do through the cloud platform of thethings.io. For further info you should take a look at https://thethings.io/ 
+There is so much more that you can do through the cloud platform of thethings.io. <a href="https://github.com/netbeast-co/docs/wiki/thethings.io-test-application">Here</a> you can find out how we built our first app with thethings.io. Also, for further info you should take a look at https://thethings.io/ 
