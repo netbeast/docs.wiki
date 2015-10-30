@@ -9,7 +9,7 @@ Secondly, We will create a very simple example, a "Hello World" application.
  - [Cross-compiler](#ccr)
   - [RPi toolchain](#ccrpi)
   - [OpenWRT toolchain](#ccrow)
- -[Cross-compilation](#cc)
+ - [Cross-compilation](#cc)
   - [Cross-compilation with RPi toolchain](#ccpi)
   - [Cross-compilation with OpenWRT toolchain](#ccow)
 
