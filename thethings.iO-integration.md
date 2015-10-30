@@ -1,9 +1,11 @@
 ## An IoT cloud SaaS ##
-*thethings.io* is a cloud service that allows you to easily set up applications that share and publish data to a common panel. This way you can design netbeast applications that fit better into big organisations or cities, without worrying in building your own cloud counterpart or a complex p2p system onto the Netbeast router.
+*thethings.io* is a cloud service from a partner company that allows you to easily set up applications that share and publish data to a common panel. This way you can design *Netbeast* applications that fit better into bigger scenarios like organizations or cities, without worrying about having to build your own cloud or a complex p2p system onto the Netbeast router.
 
-thethings.iO has publish several node.js packages making it a seamless development experience if you already are familiar with the Netbeast Environment.
+thethings.iO has published several node.js packages making it a seamless development experience if you already are familiar with the *Netbeast* development environment.
 
-It could be as simple as this to read temperature from a device remotely and push it to your things panel:
+### Getting started ###
+
+Here's an example app. To read temperature from a device remotely and push it to your things panel could be as simple as this :
 
 ```javascript
 // npm install thethingsio-api
@@ -17,8 +19,9 @@ client.on('ready', function () {
 });
 ```
 
+### MQTT communication ###
 
-For example here it is how to reach their servers with an <a href="https://github.com/theThings/thethingsio-mqtt-node"> mqtt connection </a>
+Here is an example on how to reach their servers with an <a href="https://github.com/theThings/thethingsio-mqtt-node"> mqtt connection </a>
 
 ```javascript
 //Example to activate a client at thethings.iO platform
@@ -95,4 +98,6 @@ rl.on('line', function (cmd) {
 })
 ```
 
-For further info you should take a look at https://thethings.io/ 
+### Wrap-up and useful stuff ###
+
+There is so much more that you can do through the cloud platform of thethings.io. For further info you should take a look at https://thethings.io/ 
