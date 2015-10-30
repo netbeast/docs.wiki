@@ -6,6 +6,7 @@ We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I re
 
 - [Prerequisites](#pre)
 - [Cross-compiling](#cc)
+ - [Configuration file](#conf)
 - [Testing](#testing)
 
 ***
@@ -21,22 +22,18 @@ We will use the **OpenWRT Toolchain**/**RPI Toolchain**. Before continuing, I re
 ***
 
 <a name="cc">
-## Cross Compiling
+## Cross-compiling
 </a>
 
-* Firstly, We need to download node source files. 
+Firstly, We need to download node source files. 
 
-```
-git clone https://github.com/nodejs/node
-```
+`git clone https://github.com/nodejs/node`
 
-* A folder named "node" will be created. 
+A folder named "node" will be created. 
 
-```
-cd node
-```
+`cd node`
 
-* Now, we need to define some global variables. This is the most important step.
+Now, we need to define some global variables. This is the most important step.
 
 **Option 1: OpenWRT Toolchain:**
 
@@ -59,7 +56,9 @@ export CXX =tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-lin
 export LINK =tools/arm-bcm2708/gcc-linaro-arm-linux-gnuebihf-raspbian/bin/arm-linux-gnueabihf-g++
 ```
 
-* Configuration file
+<a name="conf">
+### Configuration file
+</a>
 
 **Option 1: OpenWRT Toolchain:**
 ```
@@ -87,6 +86,6 @@ Copy node file to your OpenWRT device and execute
 console.log("Hello Netbeast Wolrd")
 ```
 
-* You will see "Hello Netbeast World" on the terminal.
+You will see "Hello Netbeast World" on the terminal.
 
-* You have cross compiled NodeJS successfully.
+You have cross compiled NodeJS successfully.
