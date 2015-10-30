@@ -12,7 +12,7 @@ Node.js applications are **auto-contained**. That means that they hold all their
 
 However, since they are auto-contained they are intense in disk space. Which may not be relevant on a desktop environment but that is in embedded platforms or portable devices. For this we have to provide a mechanism so _apps reuse dependences whenever there are no conflicts_. In this case –as show on the figure– JS libraries are stored within root node.js environment and reached through simbolic links during app installation.
 
-#CONTACT
+#Contact
 
 
 #References
