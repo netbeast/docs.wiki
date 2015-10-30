@@ -60,7 +60,7 @@ We are now ready to start coding.
 ***
 
 <a name="coding">
-## 3. CODING
+## Coding
 </a>
 
 A server.js file will have been created once you have created an app, . It is our main backend file where we will put all the code. 
