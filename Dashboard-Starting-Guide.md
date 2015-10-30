@@ -11,17 +11,25 @@ In this starting guide, we will explain what is the Netbeast Dashboard and how t
 
 This is a web panel from you can install, manage or publish IoT applications. For Linux + node.js.
 
+I recommend check its github repository [Here](https://github.com/netbeast-co/dashboard)
+
 <a name="Install">
 ##How to install the dashboard
 
 ###Prerequisites
 
 You need to install: 
-- [nodejs](https://nodejs.org/en/download/) 
+- nodejs
 
 If you are running on linux based system just:
 ```
-sudo apt-get install nodejs
+# Using Ubuntu
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# Using Debian, as root
+curl -sL https://deb.nodesource.com/setup_4.x | bash -
+apt-get install -y nodejs
 ```
 - npm
 
@@ -47,10 +55,6 @@ localhost:3000
 
 And you will see the **Netbeast Dashboard** running on your pc. 
 
-[IMAGEN]
-
-If you want to see how to install an example application, go to our [WIKI](https://github.com/netbeast-co/docs/wiki) or just go to **Develope**r section
-
 <a name="Example">
 ##Install an Example application
 
@@ -58,7 +62,7 @@ If you haven't installed the **Netbeast Dashboard** yet, go to [Install Netbeast
 
 In other case, we will show you how to install an application and run it in the dashboard
 
-- First one, download an example application.
+* First one, download an example application.
 You can do this running on a terminal
 
 ```
@@ -69,20 +73,20 @@ netbeast package app
 
 A new folder named "app" and a folder named "app.tar.gz" will appear. 
 
-Now run the dashboard on the terminal
+* Now run the dashboard on the terminal
 ```
 nb-dashboard
 ```
-Open your browser and type:
+* Open your browser and type:
 ```
 localhost:3000
 ```
-And finally just, drag and drop the folder "app.tar.gz" to the dashboard like this:
+* And finally just, drag and drop the folder "app.tar.gz" to the dashboard.
 
-[IMAGEN]
+* Then, you will have installed your app succesfully.
 
-Then, you will have installed your app succesfully. Now run it going to this, 
+* And you will see our "Netbeast Hello World" APP.
 
-[IMAGEN]
+<img src="https://github.com/netbeast-co/dashboard/blob/master/web/img/general_demo.gif?raw=true"></img>
 
-And you will see our "Netbeast Hello World" APP.
+
