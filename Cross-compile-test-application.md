@@ -15,7 +15,9 @@ Secondly, We will create a very simple example, a "Hello World" application.
 
 ***
 
+<a name="about">
 ## About Cross-compilation
+</a>
 
 OpenWrt is described as a Linux distribution for embedded devices. 
 
@@ -44,11 +46,15 @@ The result will be a compiled source file which works in the arm platform.
 
 ***
 
+<a name="hello">
 ## "Hello Netbeast World" example application
+</a>
 
 We need a source file and a cross-compiler as we saw before.
 
+<a name="src">
 ### Source File
+</a>
 
 In this case, we will use a simple hello world application programmed in c.
 
@@ -63,11 +69,15 @@ int main () {
 }
 ```
 
+<a name="ccr">
 ### Cross-Compiler
+</a>
 
 We will use two different cross-compilers (If you have a RPi use the first one, use the second one in other cases)
 
-1) RPI toolchain
+<a name="ccrpi">
+#### RPi toolchain
+</a>
 
 This cross-compiler has been made for cross-compiling for the RPI. This **ONLY** works with this kind of device. 
 
@@ -77,7 +87,9 @@ You can download it here :  [Rpi cross-compiler ](https://github.com/raspberrypi
 git clone https://github.com/raspberrypi/tools
 ```
 
-2) OpenWRT toolchain
+<a name="ccrow">
+#### OpenWRT toolchain
+</a>
 
 This cross-compiler has been provided by OpenWRT developers. This tool can support a lot of architectures (RPi included). You can check this [Table of Hardware](http://wiki.openwrt.org/toh/start) and find out if your device is supported. 
 
@@ -123,13 +135,17 @@ make
 
 Now relax. After some time, you will get your toolchain compiled for your selected architecture.
 
-###Cross-compilation
+<a name="cc">
+### Cross-compilation
+</a>
 
 If you want to do this with the Raspberry pi Toolchain go to [this section](#ccpi)
 
 If you want to do this with the OpenWRT Toolchain go to [this section](#ccow)
 
-### Cross-Compilation With RPI toolchain
+<a name="ccpi">
+#### Cross-Compilation With RPI toolchain
+</a>
 
 We have to choose the gcc compiler. Gcc is used for compiling C applications
 
@@ -150,13 +166,15 @@ You will see
 
 You have cross-compiled your first application successfully.
 
-### Cross-Compilation with OpenWRT toolchain
+<a name="ccow">
+#### Cross-Compilation with OpenWRT toolchain
+</a>
 
 We have to choose the gcc compiler. As we said before, it is used for compiling C applications
 ```
 openwrt/staging_dir/toochain-NAMEOFYOURARCHITETURE--SOMESTUFF/bin/yoursystem-gcc -static hello_world.c 
 ```
-* The -static option allow to compile the application with required libraries statically. 
+The -static option allow to compile the application with required libraries statically. 
 
 The result will be an a.out file. 
 
@@ -170,6 +188,6 @@ You will see
 "Hello Netbeast World"
 ```
 
-* You have cross-compiled your first application successfully.
+You have cross-compiled your first application successfully.
 
 ***
