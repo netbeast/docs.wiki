@@ -3,7 +3,7 @@
 ### [Why Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
 
 ##Sites
-* [WebSite](http://netbeast.co)
+* [Website](http://netbeast.co)
 * [Wiki](http://github.com/netbeast-co/router/wiki)
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
