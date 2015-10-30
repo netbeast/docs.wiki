@@ -1,7 +1,6 @@
-Next generation routers for IoT
 ![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)
 
-### [Why the Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
+### [Why Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
 
 ##Sites
 * [WebSite](http://netbeast.co)
