@@ -30,9 +30,6 @@
 * [Netbeast node apps](https://github.com/netbeast-co/docs/wiki/Netbeast-router-applications)
 * [Netbeast python apps](https://github.com/netbeast-co/docs/wiki/Python-apps-in-Netbeast-router)
 * [Connect to Netbeast via SFTP-FTP](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-SFTP-FTP-client)
-* [Connect to Netbeast via FTP on mac finder](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-FTP-using-mac-finder)
-* [How to configure SFTP-FTP server on NetbeastOS](https://github.com/netbeast-co/docs/wiki/Netbeast-router-SFTP-FTP-server-configuration)
-* [Work with Sublime text as SFTP-Client](https://github.com/netbeast-co/docs/wiki/Work-with-Sublime-text-as-a-SFTP-Client)
 
 ##Features
 * [thethings.io-Integration](https://github.com/netbeast-co/docs/wiki/thethings.iO-integration)
