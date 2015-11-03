@@ -29,7 +29,7 @@ In `package.json` you must specify the entry point at `main`field:
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/netbeast-co/get-started"
+    "url": "https://github.com/netbeast/get-started"
   },
   "keywords": [
     "iot",
@@ -39,9 +39,9 @@ In `package.json` you must specify the entry point at `main`field:
   "author": "jesus@netbeast.co",
   "license": "GPL 2",
   "bugs": {
-    "url": "https://github.com/netbeast-co/get-started/issues"
+    "url": "https://github.com/netbeast/get-started/issues"
   },
-  "homepage": "https://github.com/netbeast-co/get-started"
+  "homepage": "https://github.com/netbeast/get-started"
 }
 ```
 
@@ -55,7 +55,7 @@ And append a shebang at the very beginning of the file
 #!/usr/bin/env node
 ```
 
-Also if you want to run a service you may want to accept a port by parameters. You can find a sample app at https://github.com/netbeast-co/get-started, the code inside `server.js` looks like this:
+Also if you want to run a service you may want to accept a port by parameters. You can find a sample app at https://github.com/netbeast/get-started, the code inside `server.js` looks like this:
 
 ```javascript
 #!/usr/bin/env node
