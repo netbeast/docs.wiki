@@ -42,6 +42,7 @@ export AR=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architectu
 export CC=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-gcc
 export CXX=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-g++
 export LINK=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-g++
+export RANLIB=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-ranlib
 export STAGING_DIR=/route/to/openwrt/folder/staging_dir
 export LIBPATH=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/lib
 export LDFLAGS='-Wl,-rpath-link '${LIBPATH}
