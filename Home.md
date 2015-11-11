@@ -48,15 +48,16 @@ See [Documents Guidelines](https://github.com/netbeast-co/docs/wiki/Document-Gui
 * staff@netbeast.co
 
 ## Netbeast Roadmap
-- Beta (November 9th)
+- Beta (November 11th)
  - [x] Philips Hue Support
  - [x] Wemo Lights Support
  - [x] Wemo Plug Support
- - [ ] Lifx Support
- - [ ] Lockitron Support
- - [ ] Raspberry Pi 2 OS
- - [ ] API Release
- - [ ] Dashboard Re-Desing 
+ - [x] Lifx Support
+ - [x] Lockitron Support
+ - [x] Raspberry Pi 2 OS
+ - [x] API Release
+ - [x] Dashboard Re-Desing
+ 
 - Beta 2 (November 23rd)
  - [ ] Cloud Service (thethings.io)
  - [ ] Raspberry Pi B Support
