@@ -19,7 +19,7 @@ This is an Operative system based on Linux Distribution for RPI. You can install
 
 [**RPI Starting Guide**](https://github.com/netbeast/docs/wiki/NB-OS-Starting-Guide)
 
-[**DOWNLOAD THE NEW NB-OS](https://sourceforge.net/projects/netbeast/files/latest/download)
+[**DOWNLOAD THE NEW NB-OS**](https://sourceforge.net/projects/netbeast/files/latest/download)
 
 ### Dashboard
 
