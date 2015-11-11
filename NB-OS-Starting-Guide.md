@@ -9,6 +9,7 @@ In this guide we will introduce some basic concepts about the Netbeast Operative
 * [Current Devices Supported](#Devices)
 * [How to install it](#Install)
 * [First Boot](#Boot) 
+* [Default Settings](#Settings)
 
 <a name="What">
 ## What is the NB-OS 
@@ -101,3 +102,14 @@ sudo dd bs=1m if=route/to/NB-OS.img of=**r**SDIdentifier
 
 <a name="Boot">
 ## First Boot
+
+It is assumed that you have download the NB-OS and installed on your SD Card. If don't go to the previous section [How to install it](#Install).
+
+Once you have installed the NB-OS you are ready to put it on your RPI2 and power it on. 
+
+The boot process is as follow:
+
+1. Filesystem is expanded depending on your SD size.
+2. Network is named as "Netbeast-Animal" where animals is a random name between three hundred option
+3. Dashboard is started on boot. You can access to it connecting to the wifi network and typing home.netbeast on the address bar of your favourite browser 
+
