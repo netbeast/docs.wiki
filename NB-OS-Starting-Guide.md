@@ -10,6 +10,8 @@ In this guide we will introduce some basic concepts about the Netbeast Operative
 * [How to install it](#Install)
 * [First Boot](#Boot) 
 
+![NB-OS](https://github.com/netbeast/docs/blob/master/img/NB-OS_default.gif)
+
 <a name="What">
 ## What is the NB-OS 
 
@@ -127,5 +129,4 @@ In order to start using the **Netbeast Dashboard** connect to the network that h
 **Once you has been connected** to the Netbeast network, go to your favourite browse and **type on the nav bar home.netbeast**
 
  Then you will be able to see the dashboard and start installing amazing app for your smart home devices. If you want to see more about the dashboard go to  [**Dashboard Starting Guide**] (https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide)
-
 
