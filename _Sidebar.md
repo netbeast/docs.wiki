@@ -9,7 +9,7 @@
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
 ##Netbeast for Raspberry Pi
-* [Starting Guide]
+* [Starting Guide](https://github.com/netbeast/docs/wiki/NB-OS-Starting-Guide)
 * [System Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 * [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
 * [Netbeast OS wireless connections](https://github.com/netbeast-co/docs/wiki/Connect-to-an-existing-network)
