@@ -2,6 +2,7 @@
 
 **Netbeast** is an operative system that allows you to control different smart devices under a common control system favouring the communication between them regardless of their brand, the technology they use or how they work. 
 
+
 Join de community if you want to know more about the project! Visit [Netbeast](http://bit.ly/1FfOLZS)
 
 Also, go to **Downloads** and **Developer** sections and put your developments skills to test!
@@ -17,6 +18,8 @@ In order to start developing applications or just trying our system, we propose:
 This is an Operative system based on Linux Distribution for RPI. You can install this operative system to your raspberry pi and you will have our **Netbeast Dashboard** running on your RPI ready to control all your smart home devices. If you want to know how to get it or you want to know more about this project, go here:
 
 [**RPI Starting Guide**](https://github.com/netbeast/docs/wiki/NB-OS-Starting-Guide)
+
+[**DOWNLOAD THE NEW NB-OS](https://sourceforge.net/projects/netbeast/files/latest/download)
 
 ### Dashboard
 
