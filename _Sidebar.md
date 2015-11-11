@@ -8,7 +8,7 @@
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
-##Netbeast for Raspberry Pi
+##Netbeast Operative System
 * [Starting Guide](https://github.com/netbeast/docs/wiki/NB-OS-Starting-Guide)
 * [System Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 * [Netbeast OS for your RPI] (https://github.com/netbeast-co/docs/wiki/Build-your-own-netbeast-router)
