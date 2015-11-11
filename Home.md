@@ -59,7 +59,7 @@ See [Documents Guidelines](https://github.com/netbeast-co/docs/wiki/Document-Gui
  - [x] API Release
  - [x] Dashboard Re-Desing
  
-[Download it Here](https://sourceforge.net/projects/netbeast/files/latest/download)
+[**Download it Here**](https://sourceforge.net/projects/netbeast/files/latest/download)
 
 - Beta 2 (November 23rd)
  - [ ] Cloud Service (thethings.io)
