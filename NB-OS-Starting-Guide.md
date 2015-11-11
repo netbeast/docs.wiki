@@ -1,5 +1,7 @@
 #Starting Guide
 
+[**DOWNLOAD THE NETBEAST OPERATIVE SYSTEM NOW!**](https://sourceforge.net/projects/netbeast/files/latest/download)
+
 In this guide we will introduce some basic concepts about the Netbeast Operative System (NB-OS). 
 
 * [What is the NB-OS](#What)
@@ -20,6 +22,7 @@ The NB-OS has the [Netbeast Dashboard](https://github.com/netbeast/docs/wiki/Das
 
 **Coming...**Next releases will allow you to install it on some routers.If you want to know more about what are the current devices supported check this section [Current Devices Supported](#Devices)
 
+[**DOWNLOAD IT NOW**](https://sourceforge.net/projects/netbeast/files/latest/download)
 <a name="Release">
 ## Current Release and Features
 
@@ -42,9 +45,59 @@ The NB-OS has the [Netbeast Dashboard](https://github.com/netbeast/docs/wiki/Das
 <a name="Devices">
 ## Current Devices Supported
 
+* 11 November 2015
+ - [Raspberry PI 2](raspberry pi 2 model b)
+
 <a name="Install">
 ## How to install it
 
+**Prerequisites**
+* Raspberry Pi model B
+* Micro SD, minimum 4GB, recommended 8GB.
+* Wifi Dongle
+
+**Saving the NB-OS in your SD Card**
+
+* [**DOWNLOAD THE NETBEAST OPERATIVE SYSTEM**](https://sourceforge.net/projects/netbeast/files/latest/download)
+
+* Once you have downloaded the NB-OS, uncompress it, you will get "NB.OS.img"
+
+* Format your SD
+
+You are free to use any tool you want. I usually use "Disks" for Linux and "Disk Utility" for Mac.
+
+* Identify your SD
+
+LINUX: 
+```
+sudo df -h
+#This command will list all your storage devices on your computer. 
+#Just look for your SD filesystem name. It should be something like 
+# /dev/mmcblk*
+```
+MAC
+```
+diskutil list
+#Look for your SD identifier. It should be something like
+# "/dev/disks1"
+```
+
+* Save the NB-OS.Img
+
+LINUX 
+```
+sudo dd if=route/to/NB-OS.img of=SDIdentifier
+#Example:
+#sudo dd if=NB-OS.img of=/dev/mmcblk0
+```
+MAC
+```
+sudo dd bs=1m if=route/to/NB-OS.img of=**r**SDIdentifier
+#Example:
+#sudo dd bs=1m if=NB-OS.img of=/dev/**r**disk2
+```
+
+* Once you have completed all the steps below successfully, you have the NB-OS installed on your SD. Now, go to the next section [First Boot](#Boot) and you will know what happens the first time you boot the NB-OS. 
+
 <a name="Boot">
 ## First Boot
-
