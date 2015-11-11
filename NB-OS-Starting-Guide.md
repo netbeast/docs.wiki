@@ -130,3 +130,7 @@ In order to start using the **Netbeast Dashboard** connect to the network that h
 
  Then you will be able to see the dashboard and start installing amazing app for your smart home devices. If you want to see more about the dashboard go to  [**Dashboard Starting Guide**] (https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide)
 
+##References
+
+[Raspbian](https://www.raspbian.org)
+[GNU](https://www.gnu.org)
