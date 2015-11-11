@@ -106,22 +106,26 @@ It is assumed that you have download the NB-OS and installed on your SD Card. If
 
 Once you have installed the NB-OS you are ready to put it on your RPI2 and power it on. 
 
-The boot process is as follow:
+**The boot process is as follow:**
 
-1. Filesystem is expanded depending on your SD size.
+* Filesystem is expanded depending on your SD size.
 
-2. Network is named as "Netbeast-Animal" where animals is a random name between three hundred options.
+* Network is named as "Netbeast-Animal" where animals is a random name between three hundred options.
 
+```
 By default, the network configuration is:
 
-**Wifi Network Name:** Netbeast-Animal
+Wifi Network Name: Netbeast-Animal
 
-**Wifi Network Password:**netbeast (We recommend change the password)
+Wifi Network Password:netbeast (We recommend change the password)
+```
 
-3. Dashboard is started on boot. 
+* Dashboard is started on boot. 
 
 In order to start using the **Netbeast Dashboard** connect to the network that has been created like "Netbeast-Animal (See 2. For password credentials). 
 
-Once you has been connected to the Netbeast network, go to your favourite browse and type on the nav bar **home.netbeast** . Then you will be able to see the dashboard and start installing amazing app for your smart home devices. If you want to see more about the dashboard go to  [Dashboard Starting Guide] (https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide)
+**Once you has been connected** to the Netbeast network, go to your favourite browse and **type on the nav bar home.netbeast**
+
+ Then you will be able to see the dashboard and start installing amazing app for your smart home devices. If you want to see more about the dashboard go to  [**Dashboard Starting Guide**] (https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide)
 
 
