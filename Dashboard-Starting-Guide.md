@@ -66,7 +66,7 @@ In other case, we will show you how to install an application and run it in the 
 You can do this running on a terminal
 
 ```
-npm install -g netbeast
+npm install -g netbeast-cli
 netbeast new app
 netbeast package app
 ```
