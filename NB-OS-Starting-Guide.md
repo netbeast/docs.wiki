@@ -17,7 +17,7 @@ In this guide we will introduce some basic concepts about the Netbeast Operative
 
 The NB-OS is an operative system based on Linux core. This Linux distribution is composed entirely of free and open-source software, which is under the GNU Public License. 
 
-The first NB-OS release has been based on Raspbian Distribution which allow you to install it on your RPI2. 
+The first NB-OS release has been based on Raspbian Distribution which allow you to install it on your **RPI2**. 
 
 The NB-OS has the [Netbeast Dashboard](https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide/_edit) included. This will allow you to control all the smart devices that you have at home. You won't need internet connection in order to manage your devices. You just need to install it, power on and wait until "Netbeast-Animal" network appears. Then connect all your smart devices to it and let's start controlling. 
 
@@ -84,6 +84,27 @@ diskutil list
 # "/dev/disks1"
 ```
 
+* Umount your SD
+
+LINUX: 
+```
+umount /dev/mmcblk*p*
+#This command will amount your sd. You need to do it if you want save an img on it.
+#You have to umount the partition that your sd has. Normally, when you do the previous step
+#your sd has one partition created.
+#Example: 
+# umount /dev/mmcblk0p1  #p1 is the partition number of my sd named mmcblk0 
+```
+MAC
+```
+diskutil umount /dev/disk3s1
+#This command will amount your sd. You need to do it if you want save an img on it.
+#You have to umount the partition that your sd has. Normally, when you do the previous step
+#your sd has one partition created.
+#Example:
+# diskutil umount /dev/disk3s1 #s1 is the partition number of my sd named disk3
+```
+
 * Save the NB-OS.Img
 
 LINUX 
@@ -94,9 +115,9 @@ sudo dd if=route/to/NB-OS.img of=SDIdentifier
 ```
 MAC
 ```
-sudo dd bs=1m if=route/to/NB-OS.img of=**r**SDIdentifier
+sudo dd bs=1m if=route/to/NB-OS.img of=rSDIdentifier
 #Example:
-#sudo dd bs=1m if=NB-OS.img of=/dev/**r**disk2
+#sudo dd bs=1m if=NB-OS.img of=/dev/rdisk2
 ```
 
 * Once you have completed all the steps below successfully, you have the NB-OS installed on your SD. Now, go to the next section [First Boot](#Boot) and you will know what happens the first time you boot the NB-OS. 
