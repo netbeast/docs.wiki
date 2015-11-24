@@ -9,6 +9,7 @@ In this guide we will introduce some basic concepts about the Netbeast Operative
 * [Current Devices Supported](#Devices)
 * [How to install it](#Install)
 * [First Boot](#Boot) 
+* [SSH Access](#SSH)
 
 ![NB-OS](https://github.com/netbeast/docs/blob/master/img/NB-OS_default.gif)
 
@@ -145,11 +146,30 @@ Wifi Network Password:netbeast (We recommend change the password)
 
 * Dashboard is started on boot. 
 
-In order to start using the **Netbeast Dashboard** connect to the network that has been created like "Netbeast-Animal (See 2. For password credentials). 
+In order to start using the **Netbeast Dashboard** connect to the network that has been created like "Netbeast-Animal.
 
 **Once you has been connected** to the Netbeast network, go to your favourite browse and **type on the nav bar home.netbeast**
 
  Then you will be able to see the dashboard and start installing amazing app for your smart home devices. If you want to see more about the dashboard go to  [**Dashboard Starting Guide**] (https://github.com/netbeast/docs/wiki/Dashboard-Starting-Guide)
+
+<a name="SSH">
+## SSH Access
+
+If you are a developer maybe you want to access to the rpi through ssh for installing some dependences or some scripts that you do.
+
+**For accessing to the rpi through ssh:**
+
+* Connect to the network that NB OS creates. 
+ * SSID: Netbeast-Animal
+ * Password: netbeast
+
+* Go to your terminal
+```
+ssh pi@home.netbeast
+password: raspberry
+```
+
+* Then you will be connected to your raspberry pi through ssh
 
 ##References
 
