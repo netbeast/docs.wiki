@@ -87,6 +87,6 @@ localhost:3000
 
 * And you will see our "Netbeast Hello World" APP.
 
-<img src="https://github.com/netbeast-co/dashboard/blob/master/web/img/general_demo.gif?raw=true"></img>
+<img src="https://github.com/netbeast/dashboard/blob/master/web/img/general_demo.gif?raw=true"></img>
 
 
