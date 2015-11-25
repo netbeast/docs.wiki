@@ -1,3 +1,12 @@
+
+<br>
+<br>
+
+#`warning`: now our docs are being published in our gitbook and available on our website. Visit [http://netbeast.co/docs/](http://netbeast.co/docs/)
+
+<br>
+<br>
+
 ![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)
 
 **Netbeast** is an operative system that allows you to control different smart devices under a common control system favouring the communication between them regardless of their brand, the technology they use or how they work. 
