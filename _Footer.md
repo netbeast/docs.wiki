@@ -1,4 +1,4 @@
-# `warning`: now our docs are being published in our gitbook and available on our website. Visit http://netbeast.co/docs/
+# `warning`: now our docs are being published in our gitbook and available on our website. Visit [http://docs.netbeast.co/](http://docs.netbeast.co/)
 
 # Contact
 * Visit our site [https://netbeast.co](https://netbeast.co)
