@@ -40,6 +40,8 @@ cd folder_name
 npm --arch=<name> install <npm module>
 ```
 
+> Note: on some npm versions `--arch=<name>` may change to `--target_arch=<name>`
+
 * If all went well, you will have your npm module cross-compiled.
 
 <a name="test">
