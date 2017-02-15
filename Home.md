@@ -7,7 +7,7 @@
 <br>
 <br>
 
-![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)
+<a href="https://getyeti.co/" rel="some text">![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)</a>
 
 **Netbeast** is an operative system that allows you to control different smart devices under a common control system favouring the communication between them regardless of their brand, the technology they use or how they work. 
 
@@ -17,6 +17,11 @@ Join the community if you want to know more about the project! Visit [Netbeast](
 Also, go to **Downloads** and **Developer** sections and put your developments skills to test!
 
 If you want to know, why you have to choose Netbeast OS, go here [Why Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
+
+<a href="https://getyeti.co/" rel="some text">![Netbeast](https://github.com/netbeast-co/router/blob/master/img/works-with-yeti.png?raw=true)</a>
+
+Netbeast has developed an application based on this open source project called **Yeti**. 
+The app is available on the [AppStore](http://m.onelink.me/4e70ec81) for iOS and also on the [PlayStore](http://m.onelink.me/444eef11) for Android devices
 
 ## Downloads
 
