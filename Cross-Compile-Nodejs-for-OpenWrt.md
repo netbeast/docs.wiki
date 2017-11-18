@@ -38,13 +38,18 @@ Now, we need to define some global variables. This is the most important step.
 **Option 1: OpenWRT Toolchain:**
 
 ```
-export AR=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-ar
-export CC=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-gcc
-export CXX=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-g++
-export LINK=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-g++
-export RANLIB=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/bin/your-architecture-ranlib
-export STAGING_DIR=/route/to/openwrt/folder/staging_dir
-export LIBPATH=/route/to/openwrt/folder/staging_dir/toolchain-name-of-your-architecture-something/lib
+HOMEPATH="/home/username/openwrt/trunk"
+#These depend on your arch. Look it up on your build folder.
+ARCH="mips-openwrt-linux-uclibc"
+TARCH="mips_34kc_gcc-4.8-linaro_uClibc-0.9.33.2"
+
+export AR=${HOMEPATH}/staging_dir/toolchain-${TARCH}/bin/${ARCH}-ar
+export CC=${HOMEPATH}/staging_dir/toolchain-${TARCH}/bin/${ARCH}-gcc
+export CXX=${HOMEPATH}/staging_dir/toolchain-${TARCH}/bin/${ARCH}-g++
+export LINK=${HOMEPATH}/staging_dir/toolchain-${TARCH}/bin/${ARCH}-g++
+export RANLIB=${HOMEPATH}/staging_dir/toolchain-${TARCH}/bin/${ARCH}-ranlib
+export STAGING_DIR=${HOMEPATH}/staging_dir
+export LIBPATH=${HOMEPATH}/staging_dir/toolchain-${TARCH}/lib
 export LDFLAGS='-Wl,-rpath-link '${LIBPATH}
 ```
 
