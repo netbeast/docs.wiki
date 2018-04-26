@@ -1,18 +1,18 @@
 ![Netbeast](https://github.com/netbeast-co/router/blob/master/img/full-logo.png?raw=true)
 
-### [Why Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
+### [Why Netbeast?](https://github.com/netbeast-co/docs/wiki/Why-Netbeast)
 
-##Sites
+## Sites
 * [Website](http://netbeast.co)
 * [Wiki](http://github.com/netbeast-co/router/wiki)
 * [Marketplace](http://market.netbeast.co)
 * [Document Guidelines](//github.com/netbeast-co/router/wiki/Document-Guidelines)
 
-##Netbeast Operative System
+## Netbeast Operative System
 * [Starting Guide](https://github.com/netbeast/docs/wiki/NB-OS-Starting-Guide)
 * [System Architecture](https://github.com/netbeast-co/router/wiki/Architecture)
 
-##Dashboard
+## Dashboard
 * [Starting Guide](https://github.com/netbeast-co/docs/wiki/Dashboard-Starting-Guide)
 * [Get Netbeast Configuration](https://github.com/netbeast-co/docs/wiki/Get-Netbeast-router-configuration)
 * [How to install native packages on app installation](https://github.com/netbeast-co/docs/wiki/How-to-install-native-packages-on-app-installation)
