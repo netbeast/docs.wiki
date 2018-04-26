@@ -19,20 +19,20 @@
 * [How to reach your running app](https://github.com/netbeast-co/docs/wiki/How-to-reach-your-running-app)
 * [How to update the dashboard](https://github.com/netbeast-co/docs/wiki/How-to-update-the-dashboard)
 
-##API
+## API
 * [Resources](https://github.com/netbeast-co/docs/wiki/Resources)
 
-###Development Tools
+### Development Tools
 * [Resources to program IoT](https://github.com/netbeast-co/docs/wiki/Resources-to-program-IoT)
 * [Netbeast node apps](https://github.com/netbeast-co/docs/wiki/Netbeast-router-applications)
 * [Netbeast python apps](https://github.com/netbeast-co/docs/wiki/Python-apps-in-Netbeast-router)
 * [Connect to Netbeast via SFTP-FTP](https://github.com/netbeast-co/docs/wiki/Connect-to-Netbeast-router-via-SFTP-FTP-client)
 
-##Features
+## Features
 * [thethings.io-Integration](https://github.com/netbeast-co/docs/wiki/thethings.iO-integration)
  * [Test Application](https://github.com/netbeast-co/docs/wiki/thethings.io-test-application)
 
-##Others
+## Others
 * [Cross Compile Nodejs for OpenWRT-RPI2](https://github.com/netbeast-co/docs/wiki/Cross-Compile-Nodejs-for-OpenWrt)
 * [Cross Compile NPM modules](https://github.com/netbeast-co/docs/wiki/Cross-Compile-NPM-modules)
 * [Cross Compile Test App](https://github.com/netbeast-co/docs/wiki/Cross-compile-test-application)
