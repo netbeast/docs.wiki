@@ -89,7 +89,7 @@ make
 Copy node file to your OpenWRT device and execute
 ```
 ./node
-console.log("Hello Netbeast Wolrd")
+console.log("Hello Netbeast World")
 ```
 
 You will see "Hello Netbeast World" on the terminal.
